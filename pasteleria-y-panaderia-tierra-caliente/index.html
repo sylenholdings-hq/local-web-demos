@@ -10,24 +10,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
-    tailwind.config = { theme:{ extend:{
-      fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif'],serif:['"DM Serif Display"','serif']},
-      colors:{terra:'#C86B3C',masa:'#FBF5EE',ink:'#2D211A',cocoa:'#6B3F2A',cream:'#F4E6D6'}
-    }}}}
+    tailwind.config = {
+      theme: {
+        extend: {
+        terra:'#A95125',
+        masa:'#FBF5EE',
+        ink:'#2D211A',
+        cocoa:'#6B3F2A',
+        cream:'#F4E6D6'
+        }
+      }
+    }
   </script>
   <style>
     body{font-family:'Plus Jakarta Sans',sans-serif;background:#FBF5EE;color:#2D211A}
     .serif{font-family:'"DM Serif Display"',serif}
-    .hero{background-image:linear-gradient(100deg,rgba(45,33,26,.78) 0%,rgba(45,33,26,.50) 45%,rgba(45,33,26,.20) 100%),url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .hero{background-image:linear-gradient(180deg,rgba(18,13,10,.52) 0%,rgba(18,13,10,.18) 110px,rgba(18,13,10,0) 200px),linear-gradient(100deg,rgba(45,33,26,.78) 0%,rgba(45,33,26,.50) 45%,rgba(45,33,26,.20) 100%),url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
     .reveal.show{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
     .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+    /* Guaranteed palette + structural overrides (no fragile CDN dependencies) */
+    .bg-terra{background-color:#A95125 !important;}
+    .text-terra{color:#A95125 !important;}
+    .border-terra{border-color:#A95125 !important;}
+    .bg-masa{background-color:#FBF5EE !important;}
+    .text-masa{color:#FBF5EE !important;}
+    .border-masa{border-color:#FBF5EE !important;}
+    .bg-ink{background-color:#2D211A !important;}
+    .text-ink{color:#2D211A !important;}
+    .border-ink{border-color:#2D211A !important;}
+    .bg-cocoa{background-color:#6B3F2A !important;}
+    .text-cocoa{color:#6B3F2A !important;}
+    .border-cocoa{border-color:#6B3F2A !important;}
+    .bg-cream{background-color:#F4E6D6 !important;}
+    .text-cream{color:#F4E6D6 !important;}
+    .border-cream{border-color:#F4E6D6 !important;}
+
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,color .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:#2D211Af2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 32px rgba(0,0,0,.20)}
+    .site-header a,.site-header .mobile-link{color:#fff}
+    .site-header a[href^="tel:"]{color:#2D211A !important}
+    .site-header #mobileMenu{background:#2D211Afa;color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+    .map-wrap{position:relative;width:100%;height:380px;min-height:360px;overflow:hidden;border-radius:2rem;background:#e8ddd0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:460px}}
+    
   </style>
 </head>
 <body class="overflow-x-hidden antialiased">
-  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <header id="siteHeader" class="site-header">
     <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3">
         <span class="w-10 h-10 rounded-full bg-terra text-white flex items-center justify-center font-serif text-lg">T</span>
@@ -36,21 +69,21 @@
           <span class="block text-[10px] uppercase tracking-[0.24em] text-white/70 mt-1">Pastelería &amp; Panadería</span>
         </div>
       </a>
-      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
-        <a href="#story" class="hover:text-white transition">Our Story</a>
-        <a href="#specialties" class="hover:text-white transition">Specialties</a>
-        <a href="#gallery" class="hover:text-white transition">Gallery</a>
-        <a href="#reviews" class="hover:text-white transition">Reviews</a>
-        <a href="#visit" class="hover:text-white transition">Visit</a>
+      <div class="hidden lg:flex items-center gap-6 whitespace-nowrap text-sm font-medium text-white/90">
+        <a href="#story" class="hover:text-white transition whitespace-nowrap shrink-0">Our Story</a>
+        <a href="#specialties" class="hover:text-white transition whitespace-nowrap shrink-0">Specialties</a>
+        <a href="#gallery" class="hover:text-white transition whitespace-nowrap shrink-0">Gallery</a>
+        <a href="#reviews" class="hover:text-white transition whitespace-nowrap shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-white transition whitespace-nowrap shrink-0">Visit</a>
       </div>
-      <div class="hidden md:flex">
+      <div class="hidden lg:flex shrink-0 whitespace-nowrap">
         <a href="tel:+15123175888" class="inline-flex items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#f6dcc7] transition min-h-[44px]">Call Now</a>
       </div>
-      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
         <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </nav>
-    <div id="mobileMenu" class="md:hidden hidden bg-[#2D211A]/96 glass border-t border-white/10">
+    <div id="mobileMenu" class="lg:hidden hidden bg-[#2D211A]/96 glass border-t border-white/10">
       <div class="px-6 py-6 flex flex-col gap-4 text-white/90 text-base">
         <a href="#story" class="mobile-link py-2 border-b border-white/10">Our Story</a>
         <a href="#specialties" class="mobile-link py-2 border-b border-white/10">Specialties</a>
@@ -113,7 +146,7 @@
           </div>
           <div class="absolute -bottom-6 -left-2 sm:-left-6 bg-terra text-white p-6 rounded-2xl shadow-xl max-w-[240px]">
             <p class="serif text-2xl leading-tight mb-1">Made for your <span class="italic">celebrations.</span></p>
-            <p class="text-white/80 text-xs leading-relaxed">Cakes &amp; orders for life's sweet moments.</p>
+            <p class="text-white/95 text-xs leading-relaxed">Cakes &amp; orders for life's sweet moments.</p>
           </div>
         </div>
       </div>
@@ -145,7 +178,7 @@
             <div>
               <p class="text-[#F0C9A8] uppercase tracking-[0.2em] text-xs font-semibold mb-4">For your big moments</p>
               <h3 class="serif text-3xl sm:text-4xl leading-tight mb-4">Large orders for fiestas &amp; celebrations.</h3>
-              <p class="text-white/75 leading-relaxed">Planning a party, family gathering, or special event? Tierra Caliente is known for handling large orders with the same care and flavor.</p>
+              <p class="text-white/85 leading-relaxed">Planning a party, family gathering, or special event? Tierra Caliente is known for handling large orders with the same care and flavor.</p>
             </div>
             <div class="flex md:justify-end">
               <a href="tel:+15123175888" class="inline-flex items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f6dcc7] transition min-h-[48px]">Call to Ask About Orders</a>
@@ -153,7 +186,7 @@
           </div>
         </div>
       </div>
-      <p class="mt-8 text-xs text-[#7a6a60] reveal">Specialties based on publicly listed Google Business information.</p>
+      <p class="mt-8 text-xs text-[#62534A] reveal">Specialties based on publicly listed Google Business information.</p>
     </div>
   </section>
 
@@ -170,7 +203,7 @@
         <div class="reveal col-span-2 row-span-2 rounded-2xl overflow-hidden group relative min-h-[280px]">
           <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1200&q=80&auto=format&fit=crop" alt="Beautiful cupcakes and bakery sweets" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
           <div class="absolute inset-0 bg-gradient-to-t from-[#2D211A]/55 via-transparent to-transparent"></div>
-          <span class="absolute bottom-4 left-4 text-white text-sm font-medium bg-black/20 glass px-3 py-1.5 rounded-full">Sweet celebrations</span>
+          <span class="absolute bottom-4 left-4 text-white text-sm font-medium bg-black/20 glass px-3 py-1.5 rounded-full" style="background:rgba(20,14,10,.92)">Sweet celebrations</span>
         </div>
         <div class="reveal rounded-2xl overflow-hidden group aspect-square" style="transition-delay:.05s">
           <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700&q=80&auto=format&fit=crop" alt="Decorated cake" class="w-full h-full object-cover img-hover" loading="lazy">
@@ -218,7 +251,7 @@
             <p class="text-[#3f332c] leading-relaxed mb-3">Guests also highlight the clean space and helpful, friendly staff at this bakery inside International Foods on N Lamar Blvd.</p>
             <p class="text-sm text-terra">Verified Google review theme</p>
           </div>
-          <p class="text-xs text-[#7a6a60]">Review highlights summarized from public Google review themes for Pasteleria y Panaderia Tierra Caliente. No fabricated quotes or reviewer names.</p>
+          <p class="text-xs text-[#62534A]">Review highlights summarized from public Google review themes for Pasteleria y Panaderia Tierra Caliente. No fabricated quotes or reviewer names.</p>
         </div>
       </div>
     </div>
@@ -235,7 +268,7 @@
             <div class="space-y-6">
               <div class="flex gap-4">
                 <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
-                <div><p class="font-semibold text-ink mb-1">Address</p><p class="text-[#5f5047] leading-relaxed">11331a N Lamar Blvd,<br>Austin, TX 78753, United States</p><p class="text-xs text-[#8a7a70] mt-1">Located inside International Foods</p></div>
+                <div><p class="font-semibold text-ink mb-1">Address</p><p class="text-[#5f5047] leading-relaxed">11331a N Lamar Blvd,<br>Austin, TX 78753, United States</p><p class="text-xs text-[#67584E] mt-1">Located inside International Foods</p></div>
               </div>
               <div class="flex gap-4">
                 <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
@@ -249,9 +282,9 @@
                     <li class="flex justify-between gap-4"><span>Monday</span><span>6 AM – 6:30 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Tuesday</span><span>6 AM – 6:30 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Wednesday</span><span>6 AM – 6:30 PM</span></li>
-                    <li class="flex justify-between gap-4"><span>Thursday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Friday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Saturday</span><span>6 AM – 3:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#67584E]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#67584E]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>6 AM – 3:30 PM <span class="text-xs text-[#67584E]">(holiday hours may differ)</span></span></li>
                     <li class="flex justify-between gap-4"><span>Sunday</span><span>Closed</span></li>
                   </ul>
                 </div>
@@ -273,8 +306,8 @@
           </div>
         </div>
         <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
-          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#eadaca] shadow-sm bg-[#efe3d6]">
-            <iframe title="Pasteleria y Panaderia Tierra Caliente on Google Maps" src="https://www.google.com/maps?q=PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE+11331a+N+Lamar+Blvd+Austin+TX+78753&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-wrap">
+            <iframe title="Pasteleria y Panaderia Tierra Caliente on Google Maps" src="https://www.google.com/maps?q=PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE+11331a+N+Lamar+Blvd+Austin+TX+78753&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
@@ -320,7 +353,7 @@
 
   <script>
     const header = document.getElementById('siteHeader');
-    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2D211A]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2D211A]/92','glass','shadow-lg','shadow-black/10'); } };
+    const onScroll = () => { header.classList.toggle('is-scrolled', window.scrollY > 40); };
     window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
     const btn = document.getElementById('menuBtn');
     const menu = document.getElementById('mobileMenu');
