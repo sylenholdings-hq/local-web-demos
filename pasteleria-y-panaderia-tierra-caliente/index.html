@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasteleria y Panaderia Tierra Caliente | Austin, TX</title>
+  <meta name="description" content="Pasteleria y Panaderia Tierra Caliente in Austin, TX. Tres leches, manteconchas, conchas, bolillo, and custom orders for celebrations. 11331a N Lamar Blvd.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme:{ extend:{
+      fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif'],serif:['"DM Serif Display"','serif']},
+      colors:{terra:'#C86B3C',masa:'#FBF5EE',ink:'#2D211A',cocoa:'#6B3F2A',cream:'#F4E6D6'}
+    }}}}
+  </script>
+  <style>
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:#FBF5EE;color:#2D211A}
+    .serif{font-family:'"DM Serif Display"',serif}
+    .hero{background-image:linear-gradient(100deg,rgba(45,33,26,.78) 0%,rgba(45,33,26,.50) 45%,rgba(45,33,26,.20) 100%),url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-terra text-white flex items-center justify-center font-serif text-lg">T</span>
+        <div class="leading-none">
+          <span class="block font-serif text-lg sm:text-xl tracking-tight text-white">Tierra Caliente</span>
+          <span class="block text-[10px] uppercase tracking-[0.24em] text-white/70 mt-1">Pastelería &amp; Panadería</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
+        <a href="#story" class="hover:text-white transition">Our Story</a>
+        <a href="#specialties" class="hover:text-white transition">Specialties</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#reviews" class="hover:text-white transition">Reviews</a>
+        <a href="#visit" class="hover:text-white transition">Visit</a>
+      </div>
+      <div class="hidden md:flex">
+        <a href="tel:+15123175888" class="inline-flex items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#f6dcc7] transition min-h-[44px]">Call Now</a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden bg-[#2D211A]/96 glass border-t border-white/10">
+      <div class="px-6 py-6 flex flex-col gap-4 text-white/90 text-base">
+        <a href="#story" class="mobile-link py-2 border-b border-white/10">Our Story</a>
+        <a href="#specialties" class="mobile-link py-2 border-b border-white/10">Specialties</a>
+        <a href="#gallery" class="mobile-link py-2 border-b border-white/10">Gallery</a>
+        <a href="#reviews" class="mobile-link py-2 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-2">Visit Us</a>
+        <a href="tel:+15123175888" class="mt-2 inline-flex justify-center items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-5 py-3 rounded-full font-semibold min-h-[48px]">Call +1 512-317-5888</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero relative min-h-[94vh] flex items-end">
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-16 lg:pb-24 w-full">
+      <div class="max-w-2xl">
+        <p class="reveal text-[#F0C9A8] uppercase tracking-[0.3em] text-xs font-semibold mb-5 flex items-center gap-3"><span class="w-8 h-px bg-[#F0C9A8]"></span>North Lamar · Austin, Texas</p>
+        <h1 class="reveal serif text-4xl sm:text-5xl lg:text-7xl text-white leading-[0.95] tracking-tight mb-6" style="transition-delay:.05s">Sweet moments,<br><span class="italic text-[#F0C9A8]">baked with heart.</span></h1>
+        <p class="reveal text-white/85 text-base sm:text-lg leading-relaxed max-w-xl mb-8" style="transition-delay:.1s">From tres leches and manteconchas to fresh bolillo and pan dulce, Tierra Caliente brings the flavors of celebration to Austin — for everyday treats and life's big moments.</p>
+        <div class="reveal flex flex-wrap items-center gap-4 mb-8" style="transition-delay:.15s">
+          <a href="https://www.google.com/maps/place/PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE/@30.3817083,-97.6851987,17z/data=!3m1!4b1!4m6!3m5!1s0x8644cb0ac1b236b5:0x2dcc8bc60943fd66!8m2!3d30.3817083!4d-97.6851987" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f6dcc7] transition min-h-[48px] shadow-lg shadow-black/10">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+            Get Directions
+          </a>
+          <a href="tel:+15123175888" class="inline-flex items-center gap-2 border border-white/40 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Call +1 512-317-5888</a>
+        </div>
+        <div class="reveal inline-flex flex-wrap items-center gap-4 bg-white/10 glass border border-white/15 rounded-2xl px-5 py-3.5 text-white" style="transition-delay:.2s">
+          <span class="font-semibold text-lg text-[#F0C9A8]">★ 4.5</span>
+          <span class="h-5 w-px bg-white/20 hidden sm:block"></span>
+          <span class="text-sm text-white/85">45 Google reviews · Loved for cakes &amp; pan dulce</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-[#2D211A] text-[#eadaca] py-5 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-3 text-[11px] sm:text-xs tracking-[0.14em] uppercase">
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F0C9A8]"></span>Tres Leches &amp; Custom Cakes</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F0C9A8]"></span>Fresh Pan Dulce</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F0C9A8]"></span>Large Event &amp; Fiesta Orders</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F0C9A8]"></span>North Austin</span>
+    </div>
+  </div>
+
+  <section id="story" class="py-20 lg:py-28 bg-masa">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <p class="text-terra uppercase tracking-[0.25em] text-xs font-semibold mb-4">Our Story</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight mb-6 text-ink">A bakery for everyday cravings <span class="italic text-terra">and big celebrations.</span></h2>
+          <p class="text-[#5f5047] text-base sm:text-lg leading-relaxed mb-6">Pasteleria y Panaderia Tierra Caliente is a North Austin gem inside International Foods on N Lamar Blvd. It's where fresh pan dulce meets beautiful celebration cakes — all made with care and served with a friendly smile.</p>
+          <p class="text-[#5f5047] text-base sm:text-lg leading-relaxed mb-8">Customers come for the delicious manteconchas, tres leches cake, and fresh bolillo, and appreciate the clean space, helpful staff, and the option to place large orders for fiestas and special events.</p>
+          <div class="flex flex-wrap gap-3">
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#eadaca] text-sm text-ink">Takeaway</span>
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#eadaca] text-sm text-ink">Large event orders</span>
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#eadaca] text-sm text-ink">Clean, friendly space</span>
+          </div>
+        </div>
+        <div class="reveal relative" style="transition-delay:.1s">
+          <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-cream">
+            <img src="https://images.unsplash.com/photo-1534432182912-63863115e106?w=900&q=80&auto=format&fit=crop" alt="Beautiful decorated cake" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-6 -left-2 sm:-left-6 bg-terra text-white p-6 rounded-2xl shadow-xl max-w-[240px]">
+            <p class="serif text-2xl leading-tight mb-1">Made for your <span class="italic">celebrations.</span></p>
+            <p class="text-white/80 text-xs leading-relaxed">Cakes &amp; orders for life's sweet moments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specialties" class="py-20 lg:py-28 bg-[#F4EBE0]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14 reveal">
+        <p class="text-terra uppercase tracking-[0.25em] text-xs font-semibold mb-4">Our Specialties</p>
+        <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink mb-5">From the oven to your <span class="italic text-terra">celebration.</span></h2>
+        <p class="text-[#5f5047] text-lg leading-relaxed">Beloved favorites that keep customers coming back — from morning pan dulce to cakes for the biggest fiestas.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="reveal group bg-masa rounded-2xl overflow-hidden border border-[#eadaca] hover:shadow-xl hover:shadow-black/5 transition duration-300">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1605807646983-377bc5a76493?w=800&q=80&auto=format&fit=crop" alt="Slice of cake on a plate" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          <div class="p-6"><p class="text-xs uppercase tracking-[0.2em] text-terra font-semibold mb-2">Signature favorite</p><h3 class="serif text-2xl text-ink mb-2">Pastel de Tres Leches</h3><p class="text-[#6a5a50] leading-relaxed text-sm">A rich, moist classic that customers love for everyday treats and special occasions.</p></div>
+        </div>
+        <div class="reveal group bg-masa rounded-2xl overflow-hidden border border-[#eadaca] hover:shadow-xl hover:shadow-black/5 transition duration-300" style="transition-delay:.05s">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80&auto=format&fit=crop" alt="Fresh pastries" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          <div class="p-6"><p class="text-xs uppercase tracking-[0.2em] text-terra font-semibold mb-2">Pan dulce favorite</p><h3 class="serif text-2xl text-ink mb-2">Manteconchas & Conchas</h3><p class="text-[#6a5a50] leading-relaxed text-sm">Soft, sweet, and freshly made — the panadería staples everyone reaches for.</p></div>
+        </div>
+        <div class="reveal group bg-masa rounded-2xl overflow-hidden border border-[#eadaca] hover:shadow-xl hover:shadow-black/5 transition duration-300" style="transition-delay:.1s">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80&auto=format&fit=crop" alt="Fresh bolillo and bread" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          <div class="p-6"><p class="text-xs uppercase tracking-[0.2em] text-terra font-semibold mb-2">Fresh daily</p><h3 class="serif text-2xl text-ink mb-2">Bolillo & Pan Dulce</h3><p class="text-[#6a5a50] leading-relaxed text-sm">Fresh bread and sweet pastries ready to take home any day of the week.</p></div>
+        </div>
+        <div class="reveal bg-[#2D211A] text-white rounded-2xl p-8 flex flex-col justify-between border border-[#2D211A] md:col-span-2 lg:col-span-3" style="transition-delay:.05s">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div>
+              <p class="text-[#F0C9A8] uppercase tracking-[0.2em] text-xs font-semibold mb-4">For your big moments</p>
+              <h3 class="serif text-3xl sm:text-4xl leading-tight mb-4">Large orders for fiestas &amp; celebrations.</h3>
+              <p class="text-white/75 leading-relaxed">Planning a party, family gathering, or special event? Tierra Caliente is known for handling large orders with the same care and flavor.</p>
+            </div>
+            <div class="flex md:justify-end">
+              <a href="tel:+15123175888" class="inline-flex items-center gap-2 bg-[#F0C9A8] text-[#2D211A] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f6dcc7] transition min-h-[48px]">Call to Ask About Orders</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="mt-8 text-xs text-[#7a6a60] reveal">Specialties based on publicly listed Google Business information.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 lg:py-28 bg-masa">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+        <div>
+          <p class="text-terra uppercase tracking-[0.25em] text-xs font-semibold mb-4">A Look Inside</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink">Sweet details, <span class="italic text-terra">beautifully made.</span></h2>
+        </div>
+        <p class="text-[#5f5047] max-w-md leading-relaxed">A glimpse of the cakes, breads, and pastries that make every visit worth it.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
+        <div class="reveal col-span-2 row-span-2 rounded-2xl overflow-hidden group relative min-h-[280px]">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1200&q=80&auto=format&fit=crop" alt="Beautiful cupcakes and bakery sweets" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#2D211A]/55 via-transparent to-transparent"></div>
+          <span class="absolute bottom-4 left-4 text-white text-sm font-medium bg-black/20 glass px-3 py-1.5 rounded-full">Sweet celebrations</span>
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden group aspect-square" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700&q=80&auto=format&fit=crop" alt="Decorated cake" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden group aspect-square" style="transition-delay:.1s">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=700&q=80&auto=format&fit=crop" alt="Fresh baked cookies" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden group aspect-square" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&q=80&auto=format&fit=crop" alt="Fresh bread loaves" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden group aspect-square" style="transition-delay:.1s">
+          <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?w=700&q=80&auto=format&fit=crop" alt="Artisan bread" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-20 lg:py-28 bg-[#F4EBE0]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div class="reveal">
+          <p class="text-terra uppercase tracking-[0.25em] text-xs font-semibold mb-4">Google Reviews</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight mb-6 text-ink">Loved for the <span class="italic text-terra">flavor &amp; care.</span></h2>
+          <p class="text-[#5f5047] text-lg leading-relaxed mb-8">Customers praise the delicious pan dulce, manteconchas, tres leches cake, clean space, and helpful, friendly staff.</p>
+          <div class="flex items-end gap-4 mb-8">
+            <span class="serif text-7xl leading-none text-terra">4.5</span>
+            <div class="pb-2">
+              <div class="flex text-[#d89a5a] mb-1 text-lg" aria-label="4.5 out of 5 stars">★★★★★</div>
+              <p class="text-[#6a5a50] text-sm">Based on 45 Google reviews</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/place/PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE/@30.3817083,-97.6851987,17z/data=!3m1!4b1!4m6!3m5!1s0x8644cb0ac1b236b5:0x2dcc8bc60943fd66!8m2!3d30.3817083!4d-97.6851987" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-terra text-white px-7 py-3.5 rounded-full font-semibold hover:bg-[#b55d32] transition min-h-[48px]">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+            Leave a Review on Google
+          </a>
+        </div>
+        <div class="grid gap-5 reveal" style="transition-delay:.1s">
+          <div class="bg-masa border border-[#eadaca] rounded-2xl p-6">
+            <div class="flex text-[#d89a5a] mb-3 text-sm">★★★★★</div>
+            <p class="text-[#3f332c] leading-relaxed mb-3">Google reviewers praise the delicious pan dulce, manteconchas, and tres leches cake — favorites for both everyday treats and special moments.</p>
+            <p class="text-sm text-terra">Verified Google review theme</p>
+          </div>
+          <div class="bg-masa border border-[#eadaca] rounded-2xl p-6">
+            <div class="flex text-[#d89a5a] mb-3 text-sm">★★★★★</div>
+            <p class="text-[#3f332c] leading-relaxed mb-3">Guests also highlight the clean space and helpful, friendly staff at this bakery inside International Foods on N Lamar Blvd.</p>
+            <p class="text-sm text-terra">Verified Google review theme</p>
+          </div>
+          <p class="text-xs text-[#7a6a60]">Review highlights summarized from public Google review themes for Pasteleria y Panaderia Tierra Caliente. No fabricated quotes or reviewer names.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="py-20 lg:py-28 bg-masa">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
+        <div class="reveal">
+          <p class="text-terra uppercase tracking-[0.25em] text-xs font-semibold mb-4">Visit Us</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink mb-6">Find us on <span class="italic text-terra">N Lamar.</span></h2>
+          <p class="text-[#5f5047] text-lg leading-relaxed mb-8">Stop in for fresh pan dulce, pick up a cake, or call ahead for a large celebration order. We're inside International Foods on N Lamar Blvd.</p>
+          <div class="bg-white border border-[#eadaca] rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Address</p><p class="text-[#5f5047] leading-relaxed">11331a N Lamar Blvd,<br>Austin, TX 78753, United States</p><p class="text-xs text-[#8a7a70] mt-1">Located inside International Foods</p></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Phone</p><a href="tel:+15123175888" class="text-terra font-medium hover:underline">+1 512-317-5888</a></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+                <div class="w-full">
+                  <p class="font-semibold text-ink mb-2">Hours</p>
+                  <ul class="text-[#5f5047] text-sm leading-7">
+                    <li class="flex justify-between gap-4"><span>Monday</span><span>6 AM – 6:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Tuesday</span><span>6 AM – 6:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Wednesday</span><span>6 AM – 6:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>6 AM – 6:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>6 AM – 3:30 PM <span class="text-xs text-[#8a7a70]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Sunday</span><span>Closed</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f8eadf] text-terra flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M13.828 10.172a4 4 0 0 0-5.656 0l-4 4a4 4 0 1 0 5.656 5.656l1.102-1.101m-.758-4.899a4 4 0 0 0 5.656 0l4-4a4 4 0 0 0-5.656-5.656l-1.1 1.1"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Find us online</p>
+                  <div class="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                    <a href="https://www.facebook.com/207384396465838" target="_blank" rel="noopener" class="text-terra hover:underline">Facebook</a>
+                    <a href="https://panaderiatierracalienteatx.wordpress.com/" target="_blank" rel="noopener" class="text-terra hover:underline">Website</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/place/PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE/@30.3817083,-97.6851987,17z/data=!3m1!4b1!4m6!3m5!1s0x8644cb0ac1b236b5:0x2dcc8bc60943fd66!8m2!3d30.3817083!4d-97.6851987" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-terra text-white px-6 py-3 rounded-full font-semibold hover:bg-[#b55d32] transition min-h-[48px]">Open in Google Maps</a>
+              <a href="tel:+15123175888" class="inline-flex items-center gap-2 border border-[#2D211A]/20 text-ink px-6 py-3 rounded-full font-semibold hover:bg-[#FBF5EE] transition min-h-[48px]">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
+          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#eadaca] shadow-sm bg-[#efe3d6]">
+            <iframe title="Pasteleria y Panaderia Tierra Caliente on Google Maps" src="https://www.google.com/maps?q=PASTELERIA+Y+PANADERIA+TIERRA+CALIENTE+11331a+N+Lamar+Blvd+Austin+TX+78753&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#211813] text-[#dccfc2] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <p class="font-serif text-2xl text-white leading-tight mb-2">Pasteleria y Panaderia<br>Tierra Caliente</p>
+          <p class="text-[10px] uppercase tracking-[0.24em] text-[#cdb9a8] mb-4">Austin, Texas</p>
+          <p class="text-sm leading-relaxed text-[#cdb9a8] max-w-xs">Cakes, pan dulce, and fresh bread for everyday moments and life's biggest celebrations.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Visit</p>
+          <p class="text-sm leading-relaxed text-[#cdb9a8]">11331a N Lamar Blvd,<br>Austin, TX 78753</p>
+          <a href="tel:+15123175888" class="inline-block mt-3 text-sm text-[#F0C9A8] hover:underline">+1 512-317-5888</a>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Hours</p>
+          <p class="text-sm leading-relaxed text-[#cdb9a8]">Mon–Fri: 6 AM – 6:30 PM<br>Sat: 6 AM – 3:30 PM<br>Sun: Closed</p>
+          <p class="text-xs text-[#a99888] mt-2">Holiday hours may differ.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#story" class="hover:text-white transition">Our Story</a></li>
+            <li><a href="#specialties" class="hover:text-white transition">Specialties</a></li>
+            <li><a href="#reviews" class="hover:text-white transition">Reviews</a></li>
+            <li><a href="#visit" class="hover:text-white transition">Visit &amp; Map</a></li>
+            <li><a href="https://www.facebook.com/207384396465838" target="_blank" rel="noopener" class="hover:text-white transition">Facebook</a></li>
+            <li><a href="https://panaderiatierracalienteatx.wordpress.com/" target="_blank" rel="noopener" class="hover:text-white transition">Website</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-[#a99888]">
+        <p>© 2026 Pasteleria y Panaderia Tierra Caliente. All rights reserved.</p>
+        <p class="max-w-xl md:text-right">Complimentary preview concept prepared for Pasteleria y Panaderia Tierra Caliente. Details shown are based on publicly listed Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2D211A]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2D211A]/92','glass','shadow-lg','shadow-black/10'); } };
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); icon.innerHTML = open ? '<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>' : '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded','false'); icon.innerHTML = '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; }));
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
