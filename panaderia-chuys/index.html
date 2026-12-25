@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panaderia Chuy's | Fresh Pan Dulce in Austin, TX</title>
+  <meta name="description" content="Panaderia Chuy's in Austin, TX. Fresh sweet bread, cheese bread loaf, and classic pan dulce. 801 E William Cannon Dr. Open daily 8 AM–9:30 PM.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme:{ extend:{
+      fontFamily:{sans:['DM Sans','sans-serif'],display:['"Bricolage Grotesque"','sans-serif']},
+      colors:{mint:'#1F8A70',lime:'#D7F26A',ink:'#1E2B28',paper:'#F8FAF7',sand:'#EEF3EE'}
+    }}}}
+  </script>
+  <style>
+    body{font-family:'DM Sans',sans-serif;background:#F8FAF7;color:#1E2B28}
+    .display{font-family:'"Bricolage Grotesque"',sans-serif}
+    .hero{background-image:linear-gradient(110deg,rgba(30,43,40,.80) 0%,rgba(30,43,40,.52) 45%,rgba(30,43,40,.20) 100%),url('https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+    .marquee span{white-space:nowrap}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-xl bg-lime text-ink flex items-center justify-center display text-lg font-extrabold">C</span>
+        <div class="leading-none">
+          <span class="block display text-xl tracking-tight text-white font-bold">Panaderia Chuy's</span>
+          <span class="block text-[10px] uppercase tracking-[0.26em] text-white/70 mt-1">Austin, Texas</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#favorites" class="hover:text-white transition">Favorites</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#reviews" class="hover:text-white transition">Reviews</a>
+        <a href="#visit" class="hover:text-white transition">Visit</a>
+      </div>
+      <div class="hidden md:flex">
+        <a href="tel:+15124459120" class="inline-flex items-center gap-2 bg-lime text-ink px-5 py-2.5 rounded-full text-sm font-bold hover:bg-[#e6fb8a] transition min-h-[44px]">Call Now</a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden bg-[#1E2B28]/96 glass border-t border-white/10">
+      <div class="px-6 py-6 flex flex-col gap-4 text-white/90 text-base">
+        <a href="#about" class="mobile-link py-2 border-b border-white/10">About</a>
+        <a href="#favorites" class="mobile-link py-2 border-b border-white/10">Favorites</a>
+        <a href="#gallery" class="mobile-link py-2 border-b border-white/10">Gallery</a>
+        <a href="#reviews" class="mobile-link py-2 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-2">Visit Us</a>
+        <a href="tel:+15124459120" class="mt-2 inline-flex justify-center items-center gap-2 bg-lime text-ink px-5 py-3 rounded-full font-bold min-h-[48px]">Call +1 512-445-9120</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero relative min-h-[94vh] flex items-end">
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-16 lg:pb-24 w-full">
+      <div class="max-w-2xl">
+        <div class="reveal inline-flex items-center gap-2 bg-lime text-ink px-4 py-2 rounded-full text-xs font-bold uppercase tracking-[0.16em] mb-6">
+          <span class="w-2 h-2 rounded-full bg-mint"></span> Open Daily · 8 AM – 9:30 PM
+        </div>
+        <h1 class="reveal display text-4xl sm:text-5xl lg:text-7xl text-white leading-[0.92] tracking-tight mb-6 font-extrabold" style="transition-delay:.05s">Fresh pan dulce.<br><span class="text-lime">Grab a tray.</span><br>Stay a while.</h1>
+        <p class="reveal text-white/85 text-base sm:text-lg leading-relaxed max-w-xl mb-8" style="transition-delay:.1s">Panaderia Chuy's is a South Austin neighborhood bakery known for fresh sweet bread, friendly service, and the simple joy of picking your favorites with a tray and tongs.</p>
+        <div class="reveal flex flex-wrap items-center gap-4 mb-8" style="transition-delay:.15s">
+          <a href="https://www.google.com/maps/place/Panaderia+Chuy's/@30.1904843,-97.7739432,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b345965e0b0b:0xef36c64d93a2e45b!8m2!3d30.1904843!4d-97.7739432" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-lime text-ink px-7 py-3.5 rounded-full font-bold hover:bg-[#e6fb8a] transition min-h-[48px]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+            Get Directions
+          </a>
+          <a href="tel:+15124459120" class="inline-flex items-center gap-2 border border-white/40 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Call +1 512-445-9120</a>
+        </div>
+        <div class="reveal inline-flex flex-wrap items-center gap-4 bg-white/10 glass border border-white/15 rounded-2xl px-5 py-3.5 text-white" style="transition-delay:.2s">
+          <span class="font-bold text-lg text-lime">★ 3.8</span>
+          <span class="h-5 w-px bg-white/20 hidden sm:block"></span>
+          <span class="text-sm text-white/85">35 Google reviews · Known for fresh sweet bread</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-mint text-white py-4 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-6 gap-y-2 text-[11px] sm:text-xs tracking-[0.14em] uppercase font-semibold">
+      <span>Fresh Sweet Bread</span>
+      <span class="text-lime">●</span>
+      <span>Self-Serve Tray & Tongs</span>
+      <span class="text-lime">●</span>
+      <span>Takeaway</span>
+      <span class="text-lime">●</span>
+      <span>Century South · Austin</span>
+    </div>
+  </div>
+
+  <section id="about" class="py-20 lg:py-28 bg-paper">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <div class="rounded-[2rem] overflow-hidden aspect-[4/5] bg-sand">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&q=80&auto=format&fit=crop" alt="Fresh bread loaves at a bakery" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay:.1s">
+          <p class="text-mint uppercase tracking-[0.25em] text-xs font-bold mb-4">About Panaderia Chuy's</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight mb-6 text-ink font-extrabold">Your neighborhood stop for <span class="text-mint">fresh pan dulce.</span></h2>
+          <p class="text-[#4f5f5a] text-base sm:text-lg leading-relaxed mb-6">Panaderia Chuy's is the kind of local bakery where you grab a tray, pick your favorites, and leave with something warm and sweet. It's a simple, friendly South Austin spot built around fresh bread and everyday treats.</p>
+          <p class="text-[#4f5f5a] text-base sm:text-lg leading-relaxed mb-8">Neighbors appreciate the fresh sweet bread, friendly service, and pastries that stay fresh longer than what you'll find at the grocery store.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="bg-sand rounded-2xl p-5 border border-[#dbe7e2]">
+              <p class="display font-bold text-ink text-lg mb-1">Pick your own</p>
+              <p class="text-sm text-[#5a6a65] leading-relaxed">The classic self-serve tray-and-tongs panadería experience.</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-5 border border-[#dbe7e2]">
+              <p class="display font-bold text-ink text-lg mb-1">Open late</p>
+              <p class="text-sm text-[#5a6a65] leading-relaxed">Open daily from 8:00 AM to 9:30 PM for your sweet fix.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="favorites" class="py-20 lg:py-28 bg-sand">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+        <div>
+          <p class="text-mint uppercase tracking-[0.25em] text-xs font-bold mb-4">What to Grab</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight text-ink font-extrabold">Fresh picks, <span class="text-mint">every day.</span></h2>
+        </div>
+        <p class="text-[#4f5f5a] max-w-md leading-relaxed">A few favorites customers love at this Century South panadería.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="reveal bg-paper rounded-2xl overflow-hidden border border-[#dbe7e2] group">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=900&q=80&auto=format&fit=crop" alt="Fresh baked bread loaf" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          <div class="p-6">
+            <span class="inline-block bg-[#e6f4ef] text-mint text-xs font-bold uppercase tracking-[0.14em] px-3 py-1 rounded-full mb-3">Customer favorite</span>
+            <h3 class="display text-2xl font-bold text-ink mb-2">Fresh Sweet Bread</h3>
+            <p class="text-[#5a6a65] text-sm leading-relaxed">The classic pan dulce people come in for — fresh, soft, and satisfying.</p>
+          </div>
+        </div>
+        <div class="reveal bg-paper rounded-2xl overflow-hidden border border-[#dbe7e2] group" style="transition-delay:.05s">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=80&auto=format&fit=crop" alt="Artisan bread assortment" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          <div class="p-6">
+            <span class="inline-block bg-[#e6f4ef] text-mint text-xs font-bold uppercase tracking-[0.14em] px-3 py-1 rounded-full mb-3">Must try</span>
+            <h3 class="display text-2xl font-bold text-ink mb-2">Cheese Bread Loaf</h3>
+            <p class="text-[#5a6a65] text-sm leading-relaxed">A savory-sweet loaf that makes a perfect grab-and-go treat.</p>
+          </div>
+        </div>
+        <div class="reveal bg-mint text-white rounded-2xl p-8 flex flex-col justify-between min-h-[320px]" style="transition-delay:.1s">
+          <div>
+            <p class="text-lime uppercase tracking-[0.2em] text-xs font-bold mb-4">The experience</p>
+            <h3 class="display text-3xl font-extrabold leading-tight mb-4">Tray. Tongs.<br>Your favorites.</h3>
+            <p class="text-white/80 leading-relaxed">Pick what looks good, take it to the counter, and enjoy fresh bakery treats the old-school way.</p>
+          </div>
+          <a href="#visit" class="inline-flex items-center gap-2 text-lime font-bold mt-8 hover:gap-3 transition-all">Come visit <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17 8l4 4m0 0-4 4m4-4H3"/></svg></a>
+        </div>
+      </div>
+      <p class="mt-8 text-xs text-[#6a7a75] reveal">Highlights based on publicly listed Google Business information.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 lg:py-28 bg-paper">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <p class="text-mint uppercase tracking-[0.25em] text-xs font-bold mb-4">Fresh from the Bakery</p>
+        <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight text-ink font-extrabold">Baked fresh. <span class="text-mint">Gone fast.</span></h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80&auto=format&fit=crop" alt="Fresh croissants and pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group mt-6 md:mt-10" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=800&q=80&auto=format&fit=crop" alt="Sweet pastries in a bakery" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group" style="transition-delay:.1s">
+          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=800&q=80&auto=format&fit=crop" alt="Fresh bread" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group mt-6 md:mt-10" style="transition-delay:.15s">
+          <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80&auto=format&fit=crop" alt="Bakery display case" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-20 lg:py-28 bg-[#1E2B28] text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div class="reveal">
+          <p class="text-lime uppercase tracking-[0.25em] text-xs font-bold mb-4">Google Reviews</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight mb-6 font-extrabold">Fresh bread.<br><span class="text-lime">Friendly faces.</span></h2>
+          <p class="text-white/75 text-lg leading-relaxed mb-8">Neighbors know Panaderia Chuy's for fresh sweet bread, friendly service, and pastries that stay fresh longer than local grocery stores.</p>
+          <div class="flex items-end gap-4 mb-8">
+            <span class="display text-7xl leading-none text-lime font-extrabold">3.8</span>
+            <div class="pb-2">
+              <div class="flex text-lime mb-1 text-lg" aria-label="3.8 out of 5 stars">★★★★☆</div>
+              <p class="text-white/70 text-sm">Based on 35 Google reviews</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/place/Panaderia+Chuy's/@30.1904843,-97.7739432,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b345965e0b0b:0xef36c64d93a2e45b!8m2!3d30.1904843!4d-97.7739432" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-lime text-ink px-7 py-3.5 rounded-full font-bold hover:bg-[#e6fb8a] transition min-h-[48px]">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+            Leave a Review on Google
+          </a>
+        </div>
+        <div class="grid gap-5 reveal" style="transition-delay:.1s">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+            <div class="flex text-lime mb-3 text-sm">★★★★☆</div>
+            <p class="text-white/90 leading-relaxed mb-3">Google reviewers mention fresh sweet bread and pastries that stay fresh longer than what you'd find at local grocery stores.</p>
+            <p class="text-sm text-lime">Verified Google review theme</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+            <div class="flex text-lime mb-3 text-sm">★★★★☆</div>
+            <p class="text-white/90 leading-relaxed mb-3">Customers also point out the friendly service and the classic self-serve neighborhood panadería feel in Century South.</p>
+            <p class="text-sm text-lime">Verified Google review theme</p>
+          </div>
+          <p class="text-xs text-white/45">Review highlights summarized from public Google review themes for Panaderia Chuy's. No fabricated quotes or reviewer names.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="py-20 lg:py-28 bg-sand">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
+        <div class="reveal">
+          <p class="text-mint uppercase tracking-[0.25em] text-xs font-bold mb-4">Visit Us</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight text-ink font-extrabold mb-6">Swing by for <span class="text-mint">something sweet.</span></h2>
+          <p class="text-[#4f5f5a] text-lg leading-relaxed mb-8">Find us on E William Cannon Dr in Austin. Open every day with fresh pan dulce ready for takeaway.</p>
+          <div class="bg-paper border border-[#dbe7e2] rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#e6f4ef] text-mint flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Address</p><p class="text-[#4f5f5a] leading-relaxed">801 E William Cannon Dr,<br>Austin, TX 78745, United States</p></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#e6f4ef] text-mint flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Phone</p><a href="tel:+15124459120" class="text-mint font-medium hover:underline">+1 512-445-9120</a></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#e6f4ef] text-mint flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+                <div class="w-full">
+                  <p class="font-semibold text-ink mb-2">Hours</p>
+                  <ul class="text-[#4f5f5a] text-sm leading-7">
+                    <li class="flex justify-between gap-4"><span>Monday</span><span>8 AM – 9:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Tuesday</span><span>8 AM – 9:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Wednesday</span><span>8 AM – 9:30 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Sunday</span><span>8 AM – 9:30 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/place/Panaderia+Chuy's/@30.1904843,-97.7739432,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b345965e0b0b:0xef36c64d93a2e45b!8m2!3d30.1904843!4d-97.7739432" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-mint text-white px-6 py-3 rounded-full font-semibold hover:bg-[#18745e] transition min-h-[48px]">Open in Google Maps</a>
+              <a href="tel:+15124459120" class="inline-flex items-center gap-2 border border-[#1E2B28]/20 text-ink px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
+          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#dbe7e2] shadow-sm bg-[#e8eeea]">
+            <iframe title="Panaderia Chuy's on Google Maps" src="https://www.google.com/maps?q=Panaderia+Chuy%27s+801+E+William+Cannon+Dr+Austin+TX+78745&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#182220] text-[#ccd8d3] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-xl bg-lime text-ink flex items-center justify-center display text-lg font-extrabold">C</span>
+            <div><p class="display text-2xl text-white leading-none font-bold">Panaderia Chuy's</p><p class="text-[10px] uppercase tracking-[0.25em] text-[#b8c8c2] mt-1">Austin, TX</p></div>
+          </div>
+          <p class="text-sm leading-relaxed text-[#b8c8c2] max-w-xs">Fresh sweet bread and neighborhood panadería favorites in South Austin.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Visit</p>
+          <p class="text-sm leading-relaxed text-[#b8c8c2]">801 E William Cannon Dr,<br>Austin, TX 78745</p>
+          <a href="tel:+15124459120" class="inline-block mt-3 text-sm text-lime hover:underline">+1 512-445-9120</a>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Hours</p>
+          <p class="text-sm leading-relaxed text-[#b8c8c2]">Open daily<br>8:00 AM – 9:30 PM</p>
+          <p class="text-xs text-[#95a8a1] mt-2">Holiday hours may differ.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-white transition">About</a></li>
+            <li><a href="#favorites" class="hover:text-white transition">Favorites</a></li>
+            <li><a href="#reviews" class="hover:text-white transition">Reviews</a></li>
+            <li><a href="#visit" class="hover:text-white transition">Visit &amp; Map</a></li>
+            <li><a href="https://www.google.com/maps/place/Panaderia+Chuy's/@30.1904843,-97.7739432,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b345965e0b0b:0xef36c64d93a2e45b!8m2!3d30.1904843!4d-97.7739432" target="_blank" rel="noopener" class="hover:text-white transition">Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-[#95a8a1]">
+        <p>© 2026 Panaderia Chuy's. All rights reserved.</p>
+        <p class="max-w-xl md:text-right">Complimentary preview concept prepared for Panaderia Chuy's. Details shown are based on publicly listed Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#1E2B28]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#1E2B28]/92','glass','shadow-lg','shadow-black/10'); } };
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); icon.innerHTML = open ? '<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>' : '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded','false'); icon.innerHTML = '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; }));
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
