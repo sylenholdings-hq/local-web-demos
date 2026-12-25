@@ -10,24 +10,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
   <script>
-    tailwind.config = { theme:{ extend:{
-      fontFamily:{sans:['DM Sans','sans-serif'],serif:['Fraunces','serif']},
-      colors:{rosa:'#C75B6F',crema:'#FFF9F6',ink:'#2C1F22',clay:'#8A4A3B',dough:'#F3E6DF'}
-    }}}}
+    tailwind.config = {
+      theme: {
+        extend: {
+        crema:'#FFF9F6',
+        ink:'#2C1F22',
+        rosa:'#A94258',
+        clay:'#8A4A3B',
+        dough:'#F3E6DF'
+        }
+      }
+    }
   </script>
   <style>
     body{font-family:'DM Sans',sans-serif;background:#FFF9F6;color:#2C1F22}
     .serif{font-family:'Fraunces',serif}
-    .hero{background-image:linear-gradient(100deg,rgba(44,31,34,.72) 0%,rgba(44,31,34,.45) 48%,rgba(44,31,34,.18) 100%),url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center 45%}
+    .hero{background-image:linear-gradient(180deg,rgba(18,13,10,.52) 0%,rgba(18,13,10,.18) 110px,rgba(18,13,10,0) 200px),linear-gradient(100deg,rgba(44,31,34,.72) 0%,rgba(44,31,34,.45) 48%,rgba(44,31,34,.18) 100%),url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center 45%}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
     .reveal.show{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
     .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+    /* Guaranteed palette + structural overrides (no fragile CDN dependencies) */
+    .bg-crema{background-color:#FFF9F6 !important;}
+    .text-crema{color:#FFF9F6 !important;}
+    .border-crema{border-color:#FFF9F6 !important;}
+    .bg-ink{background-color:#2C1F22 !important;}
+    .text-ink{color:#2C1F22 !important;}
+    .border-ink{border-color:#2C1F22 !important;}
+    .bg-rosa{background-color:#A94258 !important;}
+    .text-rosa{color:#A94258 !important;}
+    .border-rosa{border-color:#A94258 !important;}
+    .bg-clay{background-color:#8A4A3B !important;}
+    .text-clay{color:#8A4A3B !important;}
+    .border-clay{border-color:#8A4A3B !important;}
+    .bg-dough{background-color:#F3E6DF !important;}
+    .text-dough{color:#F3E6DF !important;}
+    .border-dough{border-color:#F3E6DF !important;}
+
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,color .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:#2C1F22f2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 32px rgba(0,0,0,.20)}
+    .site-header a,.site-header .mobile-link{color:#fff}
+    .site-header a[href^="tel:"]{color:#2C1F22 !important}
+    .site-header #mobileMenu{background:#2C1F22fa;color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+    .map-wrap{position:relative;width:100%;height:380px;min-height:360px;overflow:hidden;border-radius:2rem;background:#e8ddd0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:460px}}
+    
   </style>
 </head>
 <body class="overflow-x-hidden antialiased">
-  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <header id="siteHeader" class="site-header">
     <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3">
         <span class="w-10 h-10 rounded-2xl bg-rosa text-white flex items-center justify-center font-serif text-lg font-bold">DF</span>
@@ -192,7 +225,7 @@
               <p class="text-white/70 text-sm">Based on 91 Google reviews</p>
             </div>
           </div>
-          <p class="text-white/75 text-lg leading-relaxed mb-8">People love the wide variety of fresh, soft, and delicious pan dulce — from conchas and empanadas to the pink cake — along with affordable prices, a welcoming traditional vibe, and very kind, friendly staff.</p>
+          <p class="text-white/85 text-lg leading-relaxed mb-8">People love the wide variety of fresh, soft, and delicious pan dulce — from conchas and empanadas to the pink cake — along with affordable prices, a welcoming traditional vibe, and very kind, friendly staff.</p>
           <a href="https://www.google.com/maps/place/DON+Felix+Bakery+LLC/@30.4188198,-97.7009724,17z/data=!4m7!3m6!1s0x8644cd823c50a7b3:0x16dbb3e76890d8b!8m2!3d30.4188198!4d-97.7009724!10e2!16s%2Fg%2F11ynb6ypp3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#F2C6CE] text-[#2C1F22] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f7dbe0] transition min-h-[48px]">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
             Leave a Review on Google
@@ -209,7 +242,7 @@
             <p class="text-white/90 leading-relaxed mb-3">Guests also mention the welcoming traditional vibe and very kind, friendly staff that make this Latino-owned bakery feel special.</p>
             <p class="text-sm text-[#F2C6CE]">Verified Google review theme</p>
           </div>
-          <p class="text-xs text-white/45">Review highlights summarized from public Google review themes for DON Felix Bakery LLC. No fabricated quotes or reviewer names.</p>
+          <p class="text-xs text-white/55">Review highlights summarized from public Google review themes for DON Felix Bakery LLC. No fabricated quotes or reviewer names.</p>
         </div>
       </div>
     </div>
@@ -240,9 +273,9 @@
                     <li class="flex justify-between gap-4"><span>Monday</span><span>8 AM – 7 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Tuesday</span><span>7 AM – 7 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Wednesday</span><span>7 AM – 7 PM</span></li>
-                    <li class="flex justify-between gap-4"><span>Thursday</span><span>7 AM – 2 PM <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Friday</span><span>Closed <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 6 PM <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>7 AM – 2 PM <span class="text-xs text-[#686066]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>Closed <span class="text-xs text-[#686066]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 6 PM <span class="text-xs text-[#686066]">(holiday hours)</span></span></li>
                     <li class="flex justify-between gap-4"><span>Sunday</span><span>8 AM – 4 PM</span></li>
                   </ul>
                 </div>
@@ -255,8 +288,8 @@
           </div>
         </div>
         <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
-          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#eadad6] shadow-sm bg-[#efe3df]">
-            <iframe title="DON Felix Bakery LLC on Google Maps" src="https://www.google.com/maps?q=DON+Felix+Bakery+LLC+2406+W+Parmer+Ln+%2398+Austin+TX+78727&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-wrap">
+            <iframe title="DON Felix Bakery LLC on Google Maps" src="https://www.google.com/maps?q=DON+Felix+Bakery+LLC+2406+W+Parmer+Ln+%2398+Austin+TX+78727&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
@@ -303,7 +336,7 @@
 
   <script>
     const header = document.getElementById('siteHeader');
-    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2C1F22]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2C1F22]/92','glass','shadow-lg','shadow-black/10'); } };
+    const onScroll = () => { header.classList.toggle('is-scrolled', window.scrollY > 40); };
     window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
     const btn = document.getElementById('menuBtn');
     const menu = document.getElementById('mobileMenu');
