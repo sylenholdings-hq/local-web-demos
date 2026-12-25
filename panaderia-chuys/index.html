@@ -10,25 +10,59 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <script>
-    tailwind.config = { theme:{ extend:{
-      fontFamily:{sans:['DM Sans','sans-serif'],display:['"Bricolage Grotesque"','sans-serif']},
-      colors:{mint:'#1F8A70',lime:'#D7F26A',ink:'#1E2B28',paper:'#F8FAF7',sand:'#EEF3EE'}
-    }}}}
+    tailwind.config = {
+      theme: {
+        extend: {
+        mint:'#157460',
+        lime:'#D7F26A',
+        ink:'#1E2B28',
+        paper:'#F8FAF7',
+        sand:'#EEF3EE'
+        }
+      }
+    }
   </script>
   <style>
     body{font-family:'DM Sans',sans-serif;background:#F8FAF7;color:#1E2B28}
     .display{font-family:'"Bricolage Grotesque"',sans-serif}
-    .hero{background-image:linear-gradient(110deg,rgba(30,43,40,.80) 0%,rgba(30,43,40,.52) 45%,rgba(30,43,40,.20) 100%),url('https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .hero{background-image:linear-gradient(180deg,rgba(18,13,10,.52) 0%,rgba(18,13,10,.18) 110px,rgba(18,13,10,0) 200px),linear-gradient(110deg,rgba(30,43,40,.80) 0%,rgba(30,43,40,.52) 45%,rgba(30,43,40,.20) 100%),url('https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
     .reveal.show{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
     .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
     .marquee span{white-space:nowrap}
+    /* Guaranteed palette + structural overrides (no fragile CDN dependencies) */
+    .bg-mint{background-color:#157460 !important;}
+    .text-mint{color:#157460 !important;}
+    .border-mint{border-color:#157460 !important;}
+    .bg-lime{background-color:#D7F26A !important;}
+    .text-lime{color:#D7F26A !important;}
+    .border-lime{border-color:#D7F26A !important;}
+    .bg-ink{background-color:#1E2B28 !important;}
+    .text-ink{color:#1E2B28 !important;}
+    .border-ink{border-color:#1E2B28 !important;}
+    .bg-paper{background-color:#F8FAF7 !important;}
+    .text-paper{color:#F8FAF7 !important;}
+    .border-paper{border-color:#F8FAF7 !important;}
+    .bg-sand{background-color:#EEF3EE !important;}
+    .text-sand{color:#EEF3EE !important;}
+    .border-sand{border-color:#EEF3EE !important;}
+
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,color .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:#1E2B28f2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 32px rgba(0,0,0,.20)}
+    .site-header a,.site-header .mobile-link{color:#fff}
+    .site-header a[href^="tel:"]{color:#1E2B28 !important}
+    .site-header #mobileMenu{background:#1E2B28fa;color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+    .site-header a[href="#home"] > span:first-child{color:#1E2B28 !important}
+    .map-wrap{position:relative;width:100%;height:380px;min-height:360px;overflow:hidden;border-radius:2rem;background:#e8ddd0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:460px}}
+    
   </style>
 </head>
 <body class="overflow-x-hidden antialiased">
-  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <header id="siteHeader" class="site-header">
     <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3">
         <span class="w-10 h-10 rounded-xl bg-lime text-ink flex items-center justify-center display text-lg font-extrabold">C</span>
@@ -157,7 +191,7 @@
           <div>
             <p class="text-lime uppercase tracking-[0.2em] text-xs font-bold mb-4">The experience</p>
             <h3 class="display text-3xl font-extrabold leading-tight mb-4">Tray. Tongs.<br>Your favorites.</h3>
-            <p class="text-white/80 leading-relaxed">Pick what looks good, take it to the counter, and enjoy fresh bakery treats the old-school way.</p>
+            <p class="text-white/95 leading-relaxed">Pick what looks good, take it to the counter, and enjoy fresh bakery treats the old-school way.</p>
           </div>
           <a href="#visit" class="inline-flex items-center gap-2 text-lime font-bold mt-8 hover:gap-3 transition-all">Come visit <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17 8l4 4m0 0-4 4m4-4H3"/></svg></a>
         </div>
@@ -195,7 +229,7 @@
         <div class="reveal">
           <p class="text-lime uppercase tracking-[0.25em] text-xs font-bold mb-4">Google Reviews</p>
           <h2 class="display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] tracking-tight mb-6 font-extrabold">Fresh bread.<br><span class="text-lime">Friendly faces.</span></h2>
-          <p class="text-white/75 text-lg leading-relaxed mb-8">Neighbors know Panaderia Chuy's for fresh sweet bread, friendly service, and pastries that stay fresh longer than local grocery stores.</p>
+          <p class="text-white/85 text-lg leading-relaxed mb-8">Neighbors know Panaderia Chuy's for fresh sweet bread, friendly service, and pastries that stay fresh longer than local grocery stores.</p>
           <div class="flex items-end gap-4 mb-8">
             <span class="display text-7xl leading-none text-lime font-extrabold">3.8</span>
             <div class="pb-2">
@@ -219,7 +253,7 @@
             <p class="text-white/90 leading-relaxed mb-3">Customers also point out the friendly service and the classic self-serve neighborhood panadería feel in Century South.</p>
             <p class="text-sm text-lime">Verified Google review theme</p>
           </div>
-          <p class="text-xs text-white/45">Review highlights summarized from public Google review themes for Panaderia Chuy's. No fabricated quotes or reviewer names.</p>
+          <p class="text-xs text-white/55">Review highlights summarized from public Google review themes for Panaderia Chuy's. No fabricated quotes or reviewer names.</p>
         </div>
       </div>
     </div>
@@ -250,9 +284,9 @@
                     <li class="flex justify-between gap-4"><span>Monday</span><span>8 AM – 9:30 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Tuesday</span><span>8 AM – 9:30 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Wednesday</span><span>8 AM – 9:30 PM</span></li>
-                    <li class="flex justify-between gap-4"><span>Thursday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Friday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
-                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#7a8a85]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#55645F]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#55645F]">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 9:30 PM <span class="text-xs text-[#55645F]">(holiday hours may differ)</span></span></li>
                     <li class="flex justify-between gap-4"><span>Sunday</span><span>8 AM – 9:30 PM</span></li>
                   </ul>
                 </div>
@@ -265,8 +299,8 @@
           </div>
         </div>
         <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
-          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#dbe7e2] shadow-sm bg-[#e8eeea]">
-            <iframe title="Panaderia Chuy's on Google Maps" src="https://www.google.com/maps?q=Panaderia+Chuy%27s+801+E+William+Cannon+Dr+Austin+TX+78745&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-wrap">
+            <iframe title="Panaderia Chuy's on Google Maps" src="https://www.google.com/maps?q=Panaderia+Chuy%27s+801+E+William+Cannon+Dr+Austin+TX+78745&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
@@ -313,7 +347,7 @@
 
   <script>
     const header = document.getElementById('siteHeader');
-    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#1E2B28]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#1E2B28]/92','glass','shadow-lg','shadow-black/10'); } };
+    const onScroll = () => { header.classList.toggle('is-scrolled', window.scrollY > 40); };
     window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
     const btn = document.getElementById('menuBtn');
     const menu = document.getElementById('mobileMenu');
