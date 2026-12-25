@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DON Felix Bakery LLC | Mexican Panadería in Austin, TX</title>
+  <meta name="description" content="DON Felix Bakery LLC in Austin, TX. Fresh pan dulce, conchas, empanadas, flan, and more. 2406 W Parmer Ln #98. Call +1 737-802-9711.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme:{ extend:{
+      fontFamily:{sans:['DM Sans','sans-serif'],serif:['Fraunces','serif']},
+      colors:{rosa:'#C75B6F',crema:'#FFF9F6',ink:'#2C1F22',clay:'#8A4A3B',dough:'#F3E6DF'}
+    }}}}
+  </script>
+  <style>
+    body{font-family:'DM Sans',sans-serif;background:#FFF9F6;color:#2C1F22}
+    .serif{font-family:'Fraunces',serif}
+    .hero{background-image:linear-gradient(100deg,rgba(44,31,34,.72) 0%,rgba(44,31,34,.45) 48%,rgba(44,31,34,.18) 100%),url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center 45%}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-2xl bg-rosa text-white flex items-center justify-center font-serif text-lg font-bold">DF</span>
+        <div class="leading-none">
+          <span class="block font-serif text-xl tracking-tight text-white">DON Felix</span>
+          <span class="block text-[10px] uppercase tracking-[0.28em] text-white/70 mt-1">Bakery · Austin</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#favorites" class="hover:text-white transition">Pan Dulce</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#reviews" class="hover:text-white transition">Reviews</a>
+        <a href="#visit" class="hover:text-white transition">Visit</a>
+      </div>
+      <div class="hidden md:flex">
+        <a href="tel:+17378029711" class="inline-flex items-center gap-2 bg-[#F2C6CE] text-[#2C1F22] px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#f7dbe0] transition min-h-[44px]">Call Now</a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden bg-[#2C1F22]/96 glass border-t border-white/10">
+      <div class="px-6 py-6 flex flex-col gap-4 text-white/90 text-base">
+        <a href="#about" class="mobile-link py-2 border-b border-white/10">About</a>
+        <a href="#favorites" class="mobile-link py-2 border-b border-white/10">Pan Dulce</a>
+        <a href="#gallery" class="mobile-link py-2 border-b border-white/10">Gallery</a>
+        <a href="#reviews" class="mobile-link py-2 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-2">Visit Us</a>
+        <a href="tel:+17378029711" class="mt-2 inline-flex justify-center items-center gap-2 bg-[#F2C6CE] text-[#2C1F22] px-5 py-3 rounded-full font-semibold min-h-[48px]">Call +1 737-802-9711</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero relative min-h-[94vh] flex items-center">
+    <div class="absolute inset-0 bg-gradient-to-r from-[#2C1F22]/30 to-transparent"></div>
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-16 w-full">
+      <div class="max-w-2xl">
+        <p class="reveal text-[#F2C6CE] uppercase tracking-[0.3em] text-xs font-semibold mb-5 flex items-center gap-3"><span class="w-8 h-px bg-[#F2C6CE]"></span>North Austin · Mexican Panadería</p>
+        <h1 class="reveal serif text-4xl sm:text-5xl lg:text-7xl text-white leading-[0.95] tracking-tight mb-6" style="transition-delay:.05s">Fresh pan dulce.<br><span class="italic text-[#F2C6CE]">Warm hearts.</span></h1>
+        <p class="reveal text-white/85 text-base sm:text-lg leading-relaxed max-w-xl mb-8" style="transition-delay:.1s">DON Felix Bakery is a Latino-owned neighborhood panadería where soft conchas, empanadas, and sweet treats are baked fresh — and everyone is welcomed like family.</p>
+        <div class="reveal flex flex-wrap items-center gap-4 mb-8" style="transition-delay:.15s">
+          <a href="https://www.google.com/maps/place/DON+Felix+Bakery+LLC/@30.4188198,-97.7009724,17z/data=!4m7!3m6!1s0x8644cd823c50a7b3:0x16dbb3e76890d8b!8m2!3d30.4188198!4d-97.7009724!10e2!16s%2Fg%2F11ynb6ypp3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#F2C6CE] text-[#2C1F22] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f7dbe0] transition min-h-[48px] shadow-lg shadow-black/10">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+            Get Directions
+          </a>
+          <a href="tel:+17378029711" class="inline-flex items-center gap-2 border border-white/40 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Call +1 737-802-9711</a>
+        </div>
+        <div class="reveal inline-flex flex-wrap items-center gap-4 bg-white/10 glass border border-white/15 rounded-2xl px-5 py-3.5 text-white" style="transition-delay:.2s">
+          <div class="flex items-center gap-1.5"><span class="font-semibold text-lg text-[#F2C6CE]">★ 4.9</span></div>
+          <div class="h-8 w-px bg-white/20 hidden sm:block"></div>
+          <p class="text-sm text-white/85"><span class="font-medium text-white">91 Google reviews</span> · A local favorite for pan dulce</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-[#2C1F22] text-[#F3E6DF] py-5 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-3 text-[11px] sm:text-xs tracking-[0.14em] uppercase">
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F2C6CE]"></span>Fresh Pan Dulce Daily</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F2C6CE]"></span>Latino-Owned Bakery</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F2C6CE]"></span>Pickup &amp; No-Contact Delivery</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#F2C6CE]"></span>$1–10 per person</span>
+    </div>
+  </div>
+
+  <section id="about" class="py-20 lg:py-28 bg-crema">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-5 reveal order-2 lg:order-1">
+          <p class="text-rosa uppercase tracking-[0.25em] text-xs font-semibold mb-4">About the Bakery</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight mb-6 text-ink">A sweet tradition,<br><span class="italic text-rosa">baked fresh.</span></h2>
+          <p class="text-[#5f4f52] text-base sm:text-lg leading-relaxed mb-6">DON Felix Bakery brings the comforting flavors of a traditional Mexican panadería to North Austin. From the first tray of conchas to the last slice of flan, everything is made to feel fresh, familiar, and full of heart.</p>
+          <p class="text-[#5f4f52] text-base sm:text-lg leading-relaxed mb-8">Customers love the soft, delicious pan dulce, the affordable prices, and the kind, welcoming staff that makes every visit feel like coming home.</p>
+          <div class="flex flex-wrap gap-3">
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#ecdcd8] text-sm text-ink">No-contact delivery</span>
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#ecdcd8] text-sm text-ink">In-store pickup</span>
+            <span class="inline-flex items-center px-4 py-2 rounded-full bg-white border border-[#ecdcd8] text-sm text-ink">Friendly, welcoming vibe</span>
+          </div>
+        </div>
+        <div class="lg:col-span-7 reveal order-1 lg:order-2" style="transition-delay:.1s">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[3/4] mt-8">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=80&auto=format&fit=crop" alt="Fresh bread and pastries at a bakery" class="w-full h-full object-cover img-hover" loading="lazy">
+            </div>
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[3/4]">
+              <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=900&q=80&auto=format&fit=crop" alt="Beautiful bakery sweets and pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="favorites" class="py-20 lg:py-28 bg-[#F7EFEC]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <p class="text-rosa uppercase tracking-[0.25em] text-xs font-semibold mb-4">Pan Dulce & Favorites</p>
+        <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink mb-5">Little bites of <span class="italic text-rosa">joy.</span></h2>
+        <p class="text-[#5f4f52] text-lg leading-relaxed">A few of the treats guests mention most — baked fresh, priced kindly, and made to brighten your day.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="reveal bg-crema rounded-2xl p-6 border border-[#eadad6] hover:-translate-y-1 transition duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-[#f6dde2] text-rosa flex items-center justify-center mb-5 text-2xl">🍞</div>
+          <h3 class="serif text-2xl text-ink mb-2">Conchas</h3>
+          <p class="text-[#6a5a5d] text-sm leading-relaxed">Soft, classic, and one of the pan dulce favorites people rave about.</p>
+        </div>
+        <div class="reveal bg-crema rounded-2xl p-6 border border-[#eadad6] hover:-translate-y-1 transition duration-300" style="transition-delay:.05s">
+          <div class="w-14 h-14 rounded-2xl bg-[#f6dde2] text-rosa flex items-center justify-center mb-5 text-2xl">🥟</div>
+          <h3 class="serif text-2xl text-ink mb-2">Empanadas</h3>
+          <p class="text-[#6a5a5d] text-sm leading-relaxed">A comforting bakery bite with that fresh, homemade feel.</p>
+        </div>
+        <div class="reveal bg-crema rounded-2xl p-6 border border-[#eadad6] hover:-translate-y-1 transition duration-300" style="transition-delay:.1s">
+          <div class="w-14 h-14 rounded-2xl bg-[#f6dde2] text-rosa flex items-center justify-center mb-5 text-2xl">🍮</div>
+          <h3 class="serif text-2xl text-ink mb-2">Flan & Marranitos</h3>
+          <p class="text-[#6a5a5d] text-sm leading-relaxed">Sweet classics that bring familiar flavor in every bite.</p>
+        </div>
+        <div class="reveal bg-crema rounded-2xl p-6 border border-[#eadad6] hover:-translate-y-1 transition duration-300" style="transition-delay:.15s">
+          <div class="w-14 h-14 rounded-2xl bg-[#f6dde2] text-rosa flex items-center justify-center mb-5 text-2xl">🎂</div>
+          <h3 class="serif text-2xl text-ink mb-2">Pink Cake & Pastries</h3>
+          <p class="text-[#6a5a5d] text-sm leading-relaxed">Colorful, celebratory treats — including the beloved pink cake.</p>
+        </div>
+      </div>
+      <p class="mt-8 text-xs text-[#7a6a6d] reveal">Highlights based on publicly listed Google Business information.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 lg:py-28 bg-crema">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+        <div>
+          <p class="text-rosa uppercase tracking-[0.25em] text-xs font-semibold mb-4">Inside the Bakery</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink">Fresh. Colorful. <span class="italic text-rosa">Irresistible.</span></h2>
+        </div>
+        <p class="text-[#5f4f52] max-w-md leading-relaxed">A peek at the kind of fresh-baked goodness that keeps Austin coming back.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5">
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=900&q=80&auto=format&fit=crop" alt="Assorted donuts and pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group md:-mt-8" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=80&auto=format&fit=crop" alt="Fresh bread loaves" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+        <div class="reveal rounded-2xl overflow-hidden aspect-[4/5] group" style="transition-delay:.1s">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=900&q=80&auto=format&fit=crop" alt="Bakery cookies and treats" class="w-full h-full object-cover img-hover" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-20 lg:py-28 bg-[#2C1F22] text-white relative overflow-hidden">
+    <div class="absolute -top-20 -left-20 w-72 h-72 bg-rosa/10 rounded-full blur-3xl"></div>
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div class="reveal">
+          <p class="text-[#F2C6CE] uppercase tracking-[0.25em] text-xs font-semibold mb-4">Google Reviews</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight mb-6">One of Austin's<br>most-loved <span class="italic text-[#F2C6CE]">panaderías.</span></h2>
+          <div class="flex items-end gap-4 mb-8">
+            <span class="serif text-7xl leading-none text-[#F2C6CE]">4.9</span>
+            <div class="pb-2">
+              <div class="flex text-[#F2C6CE] mb-1 text-lg" aria-label="4.9 out of 5 stars">★★★★★</div>
+              <p class="text-white/70 text-sm">Based on 91 Google reviews</p>
+            </div>
+          </div>
+          <p class="text-white/75 text-lg leading-relaxed mb-8">People love the wide variety of fresh, soft, and delicious pan dulce — from conchas and empanadas to the pink cake — along with affordable prices, a welcoming traditional vibe, and very kind, friendly staff.</p>
+          <a href="https://www.google.com/maps/place/DON+Felix+Bakery+LLC/@30.4188198,-97.7009724,17z/data=!4m7!3m6!1s0x8644cd823c50a7b3:0x16dbb3e76890d8b!8m2!3d30.4188198!4d-97.7009724!10e2!16s%2Fg%2F11ynb6ypp3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#F2C6CE] text-[#2C1F22] px-7 py-3.5 rounded-full font-semibold hover:bg-[#f7dbe0] transition min-h-[48px]">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+            Leave a Review on Google
+          </a>
+        </div>
+        <div class="grid gap-5 reveal" style="transition-delay:.1s">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+            <div class="flex text-[#F2C6CE] mb-3 text-sm">★★★★★</div>
+            <p class="text-white/90 leading-relaxed mb-3">Reviewers highlight the wide variety of fresh, soft, and delicious pan dulce — including conchas, empanadas, and the pink cake — at affordable prices.</p>
+            <p class="text-sm text-[#F2C6CE]">Verified Google review theme</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+            <div class="flex text-[#F2C6CE] mb-3 text-sm">★★★★★</div>
+            <p class="text-white/90 leading-relaxed mb-3">Guests also mention the welcoming traditional vibe and very kind, friendly staff that make this Latino-owned bakery feel special.</p>
+            <p class="text-sm text-[#F2C6CE]">Verified Google review theme</p>
+          </div>
+          <p class="text-xs text-white/45">Review highlights summarized from public Google review themes for DON Felix Bakery LLC. No fabricated quotes or reviewer names.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="py-20 lg:py-28 bg-[#F7EFEC]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
+        <div class="reveal">
+          <p class="text-rosa uppercase tracking-[0.25em] text-xs font-semibold mb-4">Visit Us</p>
+          <h2 class="serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight text-ink mb-6">Come by for something <span class="italic text-rosa">sweet.</span></h2>
+          <p class="text-[#5f4f52] text-lg leading-relaxed mb-8">Find us on W Parmer Ln in North Austin. Pick up your favorites in-store or order no-contact delivery.</p>
+          <div class="bg-crema border border-[#eadad6] rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f6dde2] text-rosa flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Address</p><p class="text-[#5f4f52] leading-relaxed">2406 W Parmer Ln #98,<br>Austin, TX 78727, United States</p></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f6dde2] text-rosa flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
+                <div><p class="font-semibold text-ink mb-1">Phone</p><a href="tel:+17378029711" class="text-rosa font-medium hover:underline">+1 737-802-9711</a></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#f6dde2] text-rosa flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+                <div class="w-full">
+                  <p class="font-semibold text-ink mb-2">Hours</p>
+                  <ul class="text-[#5f4f52] text-sm leading-7">
+                    <li class="flex justify-between gap-4"><span>Monday</span><span>8 AM – 7 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Tuesday</span><span>7 AM – 7 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Wednesday</span><span>7 AM – 7 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>7 AM – 2 PM <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>Closed <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>8 AM – 6 PM <span class="text-xs text-[#8a7a7d]">(holiday hours)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Sunday</span><span>8 AM – 4 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/place/DON+Felix+Bakery+LLC/@30.4188198,-97.7009724,17z/data=!4m7!3m6!1s0x8644cd823c50a7b3:0x16dbb3e76890d8b!8m2!3d30.4188198!4d-97.7009724!10e2!16s%2Fg%2F11ynb6ypp3" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-rosa text-white px-6 py-3 rounded-full font-semibold hover:bg-[#b34e61] transition min-h-[48px]">Open in Google Maps</a>
+              <a href="tel:+17378029711" class="inline-flex items-center gap-2 border border-[#2C1F22]/20 text-ink px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
+          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-[#eadad6] shadow-sm bg-[#efe3df]">
+            <iframe title="DON Felix Bakery LLC on Google Maps" src="https://www.google.com/maps?q=DON+Felix+Bakery+LLC+2406+W+Parmer+Ln+%2398+Austin+TX+78727&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#22181a] text-[#dccdcc] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-2xl bg-rosa text-white flex items-center justify-center font-serif text-lg font-bold">DF</span>
+            <div><p class="font-serif text-2xl text-white leading-none">DON Felix</p><p class="text-[10px] uppercase tracking-[0.25em] text-[#cdb8bb] mt-1">Bakery LLC · Austin, TX</p></div>
+          </div>
+          <p class="text-sm leading-relaxed text-[#cdb8bb] max-w-xs">Fresh Mexican pan dulce, made with care and served with a warm neighborhood welcome.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Visit</p>
+          <p class="text-sm leading-relaxed text-[#cdb8bb]">2406 W Parmer Ln #98,<br>Austin, TX 78727</p>
+          <a href="tel:+17378029711" class="inline-block mt-3 text-sm text-[#F2C6CE] hover:underline">+1 737-802-9711</a>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Hours</p>
+          <p class="text-sm leading-relaxed text-[#cdb8bb]">Tue–Wed: 7 AM – 7 PM<br>Thu: 7 AM – 2 PM<br>Sat: 8 AM – 6 PM · Sun: 8 AM – 4 PM<br>Mon: 8 AM – 7 PM</p>
+          <p class="text-xs text-[#aa9598] mt-2">Holiday hours may differ.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-white transition">About</a></li>
+            <li><a href="#favorites" class="hover:text-white transition">Pan Dulce</a></li>
+            <li><a href="#reviews" class="hover:text-white transition">Reviews</a></li>
+            <li><a href="#visit" class="hover:text-white transition">Visit &amp; Map</a></li>
+            <li><a href="https://www.google.com/maps/place/DON+Felix+Bakery+LLC/@30.4188198,-97.7009724,17z/data=!4m7!3m6!1s0x8644cd823c50a7b3:0x16dbb3e76890d8b!8m2!3d30.4188198!4d-97.7009724!10e2!16s%2Fg%2F11ynb6ypp3" target="_blank" rel="noopener" class="hover:text-white transition">Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-[#aa9598]">
+        <p>© 2026 DON Felix Bakery LLC. All rights reserved.</p>
+        <p class="max-w-xl md:text-right">Complimentary preview concept prepared for DON Felix Bakery LLC. Details shown are based on publicly listed Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2C1F22]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2C1F22]/92','glass','shadow-lg','shadow-black/10'); } };
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); icon.innerHTML = open ? '<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>' : '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded','false'); icon.innerHTML = '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; }));
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
