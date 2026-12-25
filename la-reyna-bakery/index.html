@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Reyna Bakery | Neighborhood Panadería in Austin, TX</title>
+  <meta name="description" content="La Reyna Bakery in Southeast Austin, TX. Traditional neighborhood Mexican panadería with fresh pan dulce and baked goods. 5200 E William Cannon Dr.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme:{ extend:{
+      fontFamily:{sans:['Outfit','sans-serif'],serif:['"Cormorant Garamond"','serif']},
+      colors:{paper:'#FBF6EF',ink:'#2B241C',gold:'#C89B3C',clay:'#A65D37',sage:'#6F7C5C'}
+    }}}}
+  </script>
+  <style>
+    body{font-family:'Outfit',sans-serif;background:#FBF6EF;color:#2B241C}
+    .serif{font-family:'"Cormorant Garamond"',serif}
+    .hero{background-image:linear-gradient(180deg,rgba(43,36,28,.35) 0%,rgba(43,36,28,.55) 55%,rgba(43,36,28,.78) 100%),url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
+    .rule{height:1px;background:linear-gradient(90deg,#C89B3C,transparent)}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="w-11 h-11 rounded-full border border-[#C89B3C]/60 text-[#F3DCA8] flex items-center justify-center font-serif text-xl font-bold bg-[#2B241C]/30">LR</span>
+        <div class="leading-none">
+          <span class="block font-serif text-2xl tracking-tight text-white">La Reyna</span>
+          <span class="block text-[10px] uppercase tracking-[0.3em] text-white/70 mt-1">Bakery · Austin</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
+        <a href="#story" class="hover:text-white transition">Our Story</a>
+        <a href="#offerings" class="hover:text-white transition">Baked Goods</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#reviews" class="hover:text-white transition">Reviews</a>
+        <a href="#visit" class="hover:text-white transition">Visit</a>
+      </div>
+      <div class="hidden md:flex">
+        <a href="tel:+15124483311" class="inline-flex items-center gap-2 bg-[#C89B3C] text-[#2B241C] px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#d9ad55] transition min-h-[44px]">Call Now</a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden bg-[#2B241C]/96 glass border-t border-white/10">
+      <div class="px-6 py-6 flex flex-col gap-4 text-white/90 text-base">
+        <a href="#story" class="mobile-link py-2 border-b border-white/10">Our Story</a>
+        <a href="#offerings" class="mobile-link py-2 border-b border-white/10">Baked Goods</a>
+        <a href="#gallery" class="mobile-link py-2 border-b border-white/10">Gallery</a>
+        <a href="#reviews" class="mobile-link py-2 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-2">Visit Us</a>
+        <a href="tel:+15124483311" class="mt-2 inline-flex justify-center items-center gap-2 bg-[#C89B3C] text-[#2B241C] px-5 py-3 rounded-full font-semibold min-h-[48px]">Call +1 512-448-3311</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero relative min-h-[94vh] flex items-end">
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-16 lg:pb-24 w-full">
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="reveal text-[#F3DCA8] uppercase tracking-[0.35em] text-xs font-semibold mb-6">Southeast Austin · Neighborhood Panadería</p>
+        <h1 class="reveal serif text-5xl sm:text-6xl lg:text-8xl text-white leading-[0.9] tracking-tight mb-6" style="transition-delay:.05s">La Reyna <span class="italic text-[#F3DCA8]">Bakery</span></h1>
+        <p class="reveal text-white/85 text-base sm:text-lg leading-relaxed max-w-xl mx-auto mb-10" style="transition-delay:.1s">A beloved Southeast Austin panadería serving fresh pan dulce and traditional baked goods — the kind of neighborhood spot that feels like home.</p>
+        <div class="reveal flex flex-wrap items-center justify-center gap-4 mb-10" style="transition-delay:.15s">
+          <a href="https://www.google.com/maps/place/La+Reyna+Bakery/@30.1805723,-97.747964,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b30c647c30fd:0x4e4737e9a37a27be!8m2!3d30.1805723!4d-97.747964" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#C89B3C] text-[#2B241C] px-8 py-3.5 rounded-full font-semibold hover:bg-[#d9ad55] transition min-h-[48px]">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+            Get Directions
+          </a>
+          <a href="tel:+15124483311" class="inline-flex items-center gap-2 border border-white/40 text-white px-8 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Call the Bakery</a>
+        </div>
+        <div class="reveal inline-flex flex-wrap items-center justify-center gap-4 bg-white/10 glass border border-white/15 rounded-2xl px-6 py-3.5 text-white" style="transition-delay:.2s">
+          <span class="font-semibold text-lg text-[#F3DCA8]">★ 4.3</span>
+          <span class="h-5 w-px bg-white/20 hidden sm:block"></span>
+          <span class="text-sm text-white/85">206 Google reviews · A trusted local panadería</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-[#2B241C] text-[#E8DCC8] py-5 border-y border-[#C89B3C]/20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-3 text-[11px] sm:text-xs tracking-[0.16em] uppercase">
+      <span>Traditional Pan Dulce</span>
+      <span class="text-[#C89B3C]">✦</span>
+      <span>Family Neighborhood Bakery</span>
+      <span class="text-[#C89B3C]">✦</span>
+      <span>Fresh Baked Goods</span>
+      <span class="text-[#C89B3C]">✦</span>
+      <span>Southeast Austin</span>
+    </div>
+  </div>
+
+  <section id="story" class="py-20 lg:py-28 bg-paper">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <p class="text-clay uppercase tracking-[0.25em] text-xs font-semibold mb-4">Our Story</p>
+          <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight mb-6 text-ink">A neighborhood tradition, <span class="italic text-clay">fresh every morning.</span></h2>
+          <div class="rule w-24 mb-8"></div>
+          <p class="text-[#5a5248] text-base sm:text-lg leading-relaxed mb-6">La Reyna Bakery is a familiar name in Southeast Austin — a family-run panadería where the shelves are filled with fresh pan dulce and the welcome is always warm.</p>
+          <p class="text-[#5a5248] text-base sm:text-lg leading-relaxed mb-8">With over 200 Google reviews, this neighborhood bakery has earned its place as a go-to stop for traditional Mexican baked goods, morning treats, and the simple comfort of something made fresh.</p>
+          <div class="flex items-center gap-8">
+            <div>
+              <p class="serif text-5xl text-clay">206</p>
+              <p class="text-sm text-[#6a6258] mt-1">Google reviews</p>
+            </div>
+            <div class="w-px h-14 bg-[#d8cdbd]"></div>
+            <div>
+              <p class="serif text-5xl text-clay">4.3★</p>
+              <p class="text-sm text-[#6a6258] mt-1">Community rating</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal relative" style="transition-delay:.1s">
+          <div class="aspect-[4/5] rounded-t-[10rem] rounded-b-[1rem] overflow-hidden bg-[#e8ddd0]">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&q=80&auto=format&fit=crop" alt="Fresh artisan bread loaves in a bakery" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-5 -left-3 sm:-left-6 bg-[#2B241C] text-[#F3DCA8] px-6 py-5 rounded-2xl shadow-xl">
+            <p class="serif text-xl leading-tight">Fresh pan dulce,<br><span class="italic">every day.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offerings" class="py-20 lg:py-28 bg-[#F2EBDF]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14 reveal">
+        <p class="text-clay uppercase tracking-[0.25em] text-xs font-semibold mb-4">From the Panadería</p>
+        <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight text-ink mb-5">Simple. Traditional. <span class="italic text-clay">Delicious.</span></h2>
+        <p class="text-[#5a5248] text-lg leading-relaxed">The classics you grew up with — baked fresh and ready to take home.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="reveal">
+          <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-5 group">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=80&auto=format&fit=crop" alt="Fresh baked pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <h3 class="serif text-3xl text-ink mb-2">Fresh Pan Dulce</h3>
+          <p class="text-[#5a5248] leading-relaxed">The heart of every Mexican panadería — sweet, soft, and baked fresh for your morning or afternoon treat.</p>
+        </div>
+        <div class="reveal" style="transition-delay:.05s">
+          <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-5 group">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=900&q=80&auto=format&fit=crop" alt="Bakery display with fresh goods" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <h3 class="serif text-3xl text-ink mb-2">Baked Goods</h3>
+          <p class="text-[#5a5248] leading-relaxed">A variety of traditional baked goods made to bring familiar flavor to every visit.</p>
+        </div>
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-5 group">
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=900&q=80&auto=format&fit=crop" alt="Sweet bread and baked treats" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <h3 class="serif text-3xl text-ink mb-2">Made for the Neighborhood</h3>
+          <p class="text-[#5a5248] leading-relaxed">A walk-in bakery where you can pick your favorites and feel right at home in Southeast Austin.</p>
+        </div>
+      </div>
+      <p class="mt-8 text-xs text-[#7a7268] reveal">Offerings based on publicly listed Google Business information.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 lg:py-28 bg-paper">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+        <div>
+          <p class="text-clay uppercase tracking-[0.25em] text-xs font-semibold mb-4">The Bakery</p>
+          <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight text-ink">Warmth in <span class="italic text-clay">every bite.</span></h2>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-12 gap-4 md:gap-5">
+        <div class="reveal col-span-2 md:col-span-7 rounded-2xl overflow-hidden min-h-[280px] md:min-h-[480px] group relative">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=1200&q=80&auto=format&fit=crop" alt="Freshly baked bread" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
+        </div>
+        <div class="reveal md:col-span-5 rounded-2xl overflow-hidden min-h-[220px] group relative" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=900&q=80&auto=format&fit=crop" alt="Cupcakes and pastries in a bakery" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
+        </div>
+        <div class="reveal md:col-span-5 rounded-2xl overflow-hidden min-h-[220px] group relative">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=900&q=80&auto=format&fit=crop" alt="Cookies and baked sweets" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
+        </div>
+        <div class="reveal col-span-2 md:col-span-7 rounded-2xl overflow-hidden min-h-[220px] md:min-h-[320px] group relative" style="transition-delay:.05s">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80&auto=format&fit=crop" alt="Fresh bread assortment" class="w-full h-full object-cover img-hover absolute inset-0" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-20 lg:py-28 bg-[#F2EBDF]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div class="reveal">
+          <p class="text-clay uppercase tracking-[0.25em] text-xs font-semibold mb-4">Google Reviews</p>
+          <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight mb-6 text-ink">A neighborhood <span class="italic text-clay">favorite.</span></h2>
+          <p class="text-[#5a5248] text-lg leading-relaxed mb-8">La Reyna Bakery has been a trusted stop for Southeast Austin locals looking for fresh pan dulce and traditional baked goods.</p>
+          <div class="flex items-end gap-4 mb-8">
+            <span class="serif text-7xl leading-none text-clay">4.3</span>
+            <div class="pb-2">
+              <div class="flex text-[#C89B3C] mb-1 text-lg" aria-label="4.3 out of 5 stars">★★★★☆</div>
+              <p class="text-[#6a6258] text-sm">Based on 206 Google reviews</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/place/La+Reyna+Bakery/@30.1805723,-97.747964,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b30c647c30fd:0x4e4737e9a37a27be!8m2!3d30.1805723!4d-97.747964" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#2B241C] text-[#F3DCA8] px-7 py-3.5 rounded-full font-semibold hover:bg-[#3a3127] transition min-h-[48px]">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+            Leave a Review on Google
+          </a>
+        </div>
+        <div class="grid gap-5 reveal" style="transition-delay:.1s">
+          <div class="bg-paper border border-[#ddd1bf] rounded-2xl p-6">
+            <div class="flex text-[#C89B3C] mb-3 text-sm">★★★★☆</div>
+            <p class="text-[#3f3831] leading-relaxed mb-3">Google reviewers know La Reyna as an established, family-run neighborhood panadería in Southeast Austin for fresh pan dulce and baked goods.</p>
+            <p class="text-sm text-clay">Verified Google review theme</p>
+          </div>
+          <div class="bg-paper border border-[#ddd1bf] rounded-2xl p-6">
+            <div class="flex text-[#C89B3C] mb-3 text-sm">★★★★☆</div>
+            <p class="text-[#3f3831] leading-relaxed mb-3">With 206 reviews, it's a long-standing local spot that neighbors return to for traditional Mexican bakery favorites.</p>
+            <p class="text-sm text-clay">Verified Google review theme</p>
+          </div>
+          <p class="text-xs text-[#7a7268]">Review highlights summarized from public Google listing information for La Reyna Bakery. No fabricated quotes or reviewer names.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="py-20 lg:py-28 bg-[#2B241C] text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
+        <div class="reveal">
+          <p class="text-[#F3DCA8] uppercase tracking-[0.25em] text-xs font-semibold mb-4">Visit Us</p>
+          <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight mb-6">Come visit the <span class="italic text-[#F3DCA8]">neighborhood</span> panadería.</h2>
+          <p class="text-white/75 text-lg leading-relaxed mb-8">Stop in on E William Cannon Dr for fresh pan dulce and baked goods — a true Southeast Austin local favorite.</p>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8">
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
+                <div><p class="font-semibold text-white mb-1">Address</p><p class="text-white/75 leading-relaxed">5200 E William Cannon Dr,<br>Austin, TX 78744, United States</p></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
+                <div><p class="font-semibold text-white mb-1">Phone</p><a href="tel:+15124483311" class="text-[#F3DCA8] font-medium hover:underline">+1 512-448-3311</a></div>
+              </div>
+              <div class="flex gap-4">
+                <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+                <div class="w-full">
+                  <p class="font-semibold text-white mb-2">Hours</p>
+                  <ul class="text-white/75 text-sm leading-7">
+                    <li class="flex justify-between gap-4"><span>Monday</span><span>7 AM – 9 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Tuesday</span><span>7 AM – 6 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Wednesday</span><span>7 AM – 6 PM</span></li>
+                    <li class="flex justify-between gap-4"><span>Thursday</span><span>7 AM – 6 PM <span class="text-xs text-white/50">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Friday</span><span>7 AM – 6 PM <span class="text-xs text-white/50">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Saturday</span><span>7 AM – 6 PM <span class="text-xs text-white/50">(holiday hours may differ)</span></span></li>
+                    <li class="flex justify-between gap-4"><span>Sunday</span><span>7 AM – 3 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/place/La+Reyna+Bakery/@30.1805723,-97.747964,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b30c647c30fd:0x4e4737e9a37a27be!8m2!3d30.1805723!4d-97.747964" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#C89B3C] text-[#2B241C] px-6 py-3 rounded-full font-semibold hover:bg-[#d9ad55] transition min-h-[48px]">Open in Google Maps</a>
+              <a href="tel:+15124483311" class="inline-flex items-center gap-2 border border-white/25 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
+          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-white/10 shadow-sm bg-[#3a3127]">
+            <iframe title="La Reyna Bakery on Google Maps" src="https://www.google.com/maps?q=La+Reyna+Bakery+5200+E+William+Cannon+Dr+Austin+TX+78744&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#1f1914] text-[#d8cabb] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <p class="font-serif text-3xl text-white leading-none mb-2">La Reyna Bakery</p>
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#c9b89f] mb-4">Southeast Austin, TX</p>
+          <p class="text-sm leading-relaxed text-[#c9b89f] max-w-xs">A traditional neighborhood panadería serving fresh pan dulce and baked goods with heart.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Visit</p>
+          <p class="text-sm leading-relaxed text-[#c9b89f]">5200 E William Cannon Dr,<br>Austin, TX 78744</p>
+          <a href="tel:+15124483311" class="inline-block mt-3 text-sm text-[#F3DCA8] hover:underline">+1 512-448-3311</a>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Hours</p>
+          <p class="text-sm leading-relaxed text-[#c9b89f]">Mon: 7 AM – 9 PM<br>Tue–Sat: 7 AM – 6 PM<br>Sun: 7 AM – 3 PM</p>
+          <p class="text-xs text-[#a89784] mt-2">Holiday hours may differ.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Explore</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#story" class="hover:text-white transition">Our Story</a></li>
+            <li><a href="#offerings" class="hover:text-white transition">Baked Goods</a></li>
+            <li><a href="#reviews" class="hover:text-white transition">Reviews</a></li>
+            <li><a href="#visit" class="hover:text-white transition">Visit &amp; Map</a></li>
+            <li><a href="https://www.google.com/maps/place/La+Reyna+Bakery/@30.1805723,-97.747964,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b30c647c30fd:0x4e4737e9a37a27be!8m2!3d30.1805723!4d-97.747964" target="_blank" rel="noopener" class="hover:text-white transition">Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-[#a89784]">
+        <p>© 2026 La Reyna Bakery. All rights reserved.</p>
+        <p class="max-w-xl md:text-right">Complimentary preview concept prepared for La Reyna Bakery. Details shown are based on publicly listed Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2B241C]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2B241C]/92','glass','shadow-lg','shadow-black/10'); } };
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); icon.innerHTML = open ? '<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>' : '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded','false'); icon.innerHTML = '<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>'; }));
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
