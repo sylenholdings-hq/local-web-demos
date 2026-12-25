@@ -10,25 +10,58 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
-    tailwind.config = { theme:{ extend:{
-      fontFamily:{sans:['Outfit','sans-serif'],serif:['"Cormorant Garamond"','serif']},
-      colors:{paper:'#FBF6EF',ink:'#2B241C',gold:'#C89B3C',clay:'#A65D37',sage:'#6F7C5C'}
-    }}}}
+    tailwind.config = {
+      theme: {
+        extend: {
+        paper:'#FBF6EF',
+        ink:'#2B241C',
+        gold:'#C89B3C',
+        clay:'#8A4826',
+        sage:'#6F7C5C'
+        }
+      }
+    }
   </script>
   <style>
     body{font-family:'Outfit',sans-serif;background:#FBF6EF;color:#2B241C}
     .serif{font-family:'"Cormorant Garamond"',serif}
-    .hero{background-image:linear-gradient(180deg,rgba(43,36,28,.35) 0%,rgba(43,36,28,.55) 55%,rgba(43,36,28,.78) 100%),url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
+    .hero{background-image:linear-gradient(180deg,rgba(18,13,10,.52) 0%,rgba(18,13,10,.18) 110px,rgba(18,13,10,0) 200px),linear-gradient(180deg,rgba(43,36,28,.35) 0%,rgba(43,36,28,.55) 55%,rgba(43,36,28,.78) 100%),url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1600&q=80&auto=format&fit=crop');background-size:cover;background-position:center}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
     .reveal.show{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
     .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)} .group:hover .img-hover{transform:scale(1.03)}
     .rule{height:1px;background:linear-gradient(90deg,#C89B3C,transparent)}
+    /* Guaranteed palette + structural overrides (no fragile CDN dependencies) */
+    .bg-paper{background-color:#FBF6EF !important;}
+    .text-paper{color:#FBF6EF !important;}
+    .border-paper{border-color:#FBF6EF !important;}
+    .bg-ink{background-color:#2B241C !important;}
+    .text-ink{color:#2B241C !important;}
+    .border-ink{border-color:#2B241C !important;}
+    .bg-gold{background-color:#C89B3C !important;}
+    .text-gold{color:#C89B3C !important;}
+    .border-gold{border-color:#C89B3C !important;}
+    .bg-clay{background-color:#8A4826 !important;}
+    .text-clay{color:#8A4826 !important;}
+    .border-clay{border-color:#8A4826 !important;}
+    .bg-sage{background-color:#6F7C5C !important;}
+    .text-sage{color:#6F7C5C !important;}
+    .border-sage{border-color:#6F7C5C !important;}
+
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,color .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:#2B241Cf2;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 32px rgba(0,0,0,.20)}
+    .site-header a,.site-header .mobile-link{color:#fff}
+    .site-header a[href^="tel:"]{color:#2B241C !important}
+    .site-header #mobileMenu{background:#2B241Cfa;color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+    .map-wrap{position:relative;width:100%;height:380px;min-height:360px;overflow:hidden;border-radius:2rem;background:#e8ddd0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:460px}}
+    
   </style>
 </head>
 <body class="overflow-x-hidden antialiased">
-  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <header id="siteHeader" class="site-header">
     <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3">
         <span class="w-11 h-11 rounded-full border border-[#C89B3C]/60 text-[#F3DCA8] flex items-center justify-center font-serif text-xl font-bold bg-[#2B241C]/30">LR</span>
@@ -160,7 +193,7 @@
           <p class="text-[#5a5248] leading-relaxed">A walk-in bakery where you can pick your favorites and feel right at home in Southeast Austin.</p>
         </div>
       </div>
-      <p class="mt-8 text-xs text-[#7a7268] reveal">Offerings based on publicly listed Google Business information.</p>
+      <p class="mt-8 text-xs text-[#5F584F] reveal">Offerings based on publicly listed Google Business information.</p>
     </div>
   </section>
 
@@ -219,7 +252,7 @@
             <p class="text-[#3f3831] leading-relaxed mb-3">With 206 reviews, it's a long-standing local spot that neighbors return to for traditional Mexican bakery favorites.</p>
             <p class="text-sm text-clay">Verified Google review theme</p>
           </div>
-          <p class="text-xs text-[#7a7268]">Review highlights summarized from public Google listing information for La Reyna Bakery. No fabricated quotes or reviewer names.</p>
+          <p class="text-xs text-[#5F584F]">Review highlights summarized from public Google listing information for La Reyna Bakery. No fabricated quotes or reviewer names.</p>
         </div>
       </div>
     </div>
@@ -231,12 +264,12 @@
         <div class="reveal">
           <p class="text-[#F3DCA8] uppercase tracking-[0.25em] text-xs font-semibold mb-4">Visit Us</p>
           <h2 class="serif text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight mb-6">Come visit the <span class="italic text-[#F3DCA8]">neighborhood</span> panadería.</h2>
-          <p class="text-white/75 text-lg leading-relaxed mb-8">Stop in on E William Cannon Dr for fresh pan dulce and baked goods — a true Southeast Austin local favorite.</p>
+          <p class="text-white/85 text-lg leading-relaxed mb-8">Stop in on E William Cannon Dr for fresh pan dulce and baked goods — a true Southeast Austin local favorite.</p>
           <div class="bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8">
             <div class="space-y-6">
               <div class="flex gap-4">
                 <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></div>
-                <div><p class="font-semibold text-white mb-1">Address</p><p class="text-white/75 leading-relaxed">5200 E William Cannon Dr,<br>Austin, TX 78744, United States</p></div>
+                <div><p class="font-semibold text-white mb-1">Address</p><p class="text-white/85 leading-relaxed">5200 E William Cannon Dr,<br>Austin, TX 78744, United States</p></div>
               </div>
               <div class="flex gap-4">
                 <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></div>
@@ -246,7 +279,7 @@
                 <div class="w-11 h-11 rounded-full bg-[#C89B3C]/15 text-[#F3DCA8] flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
                 <div class="w-full">
                   <p class="font-semibold text-white mb-2">Hours</p>
-                  <ul class="text-white/75 text-sm leading-7">
+                  <ul class="text-white/85 text-sm leading-7">
                     <li class="flex justify-between gap-4"><span>Monday</span><span>7 AM – 9 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Tuesday</span><span>7 AM – 6 PM</span></li>
                     <li class="flex justify-between gap-4"><span>Wednesday</span><span>7 AM – 6 PM</span></li>
@@ -265,8 +298,8 @@
           </div>
         </div>
         <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.1s">
-          <div class="h-full min-h-[420px] rounded-[2rem] overflow-hidden border border-white/10 shadow-sm bg-[#3a3127]">
-            <iframe title="La Reyna Bakery on Google Maps" src="https://www.google.com/maps?q=La+Reyna+Bakery+5200+E+William+Cannon+Dr+Austin+TX+78744&output=embed" width="100%" height="100%" style="border:0; min-height:420px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-wrap">
+            <iframe title="La Reyna Bakery on Google Maps" src="https://www.google.com/maps?q=La+Reyna+Bakery+5200+E+William+Cannon+Dr+Austin+TX+78744&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
@@ -311,7 +344,7 @@
 
   <script>
     const header = document.getElementById('siteHeader');
-    const onScroll = () => { if (window.scrollY > 40) { header.classList.add('bg-[#2B241C]/92','glass','shadow-lg','shadow-black/10'); } else { header.classList.remove('bg-[#2B241C]/92','glass','shadow-lg','shadow-black/10'); } };
+    const onScroll = () => { header.classList.toggle('is-scrolled', window.scrollY > 40); };
     window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
     const btn = document.getElementById('menuBtn');
     const menu = document.getElementById('mobileMenu');
