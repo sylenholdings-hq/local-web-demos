@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VilleVelo Bake Shop &amp; Espresso | NE Portland Bakery &amp; Coffee</title>
+  <meta name="description" content="VilleVelo Bake Shop & Espresso in NE Portland. Blueberry scones with lemon drizzle, breakfast sandwiches, biscuits & gravy and espresso. Open daily 7 AM–1 PM. 4.9 stars from 300 Google reviews.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine: '#183B34',
+            oat: '#F7F2E8',
+            ink: '#1E2723',
+            copper: '#A34820',
+            sage: '#57635C'
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'sans-serif'],
+            body: ['"DM Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--pine:#183B34;--oat:#F7F2E8;--ink:#1E2723;--copper:#A34820;--sage:#57635C;--cream:#FFFDF8;--line:#DCD4C4}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:#F7F2E8;color:#1E2723;margin:0}
+    .display{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.03em}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)}.group:hover .img-hover{transform:scale(1.04)}
+    /* Guaranteed inline hex overrides */
+    .bg-pine{background-color:#183B34 !important}.text-pine{color:#183B34 !important}.border-pine{border-color:#183B34 !important}
+    .bg-oat{background-color:#F7F2E8 !important}.text-oat{color:#F7F2E8 !important}.border-oat{border-color:#F7F2E8 !important}
+    .bg-ink{background-color:#1E2723 !important}.text-ink{color:#1E2723 !important}.border-ink{border-color:#1E2723 !important}
+    .bg-copper{background-color:#A34820 !important}.text-copper{color:#A34820 !important}.border-copper{border-color:#A34820 !important}
+    .text-sage{color:#57635C !important}
+    .bg-cream{background-color:#FFFDF8 !important}.text-cream{color:#FFFDF8 !important}.border-line{border-color:#DCD4C4 !important}
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;color:#fff;background:linear-gradient(180deg,rgba(15,29,26,.78) 0%,rgba(15,29,26,.34) 76%,rgba(15,29,26,0) 100%);border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:rgba(24,59,52,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 30px rgba(15,29,26,.22)}
+    .site-header a,.site-header button{color:#fff}
+    .site-header #mobileMenu{background:rgba(24,59,52,.99);border-top:1px solid rgba(255,255,255,.14)}
+    .hero{background-image:linear-gradient(180deg,rgba(15,29,26,.55) 0%,rgba(15,29,26,.18) 140px,rgba(15,29,26,.18) 220px,rgba(15,29,26,.82) 100%),linear-gradient(100deg,rgba(15,29,26,.88) 0%,rgba(15,29,26,.64) 48%,rgba(15,29,26,.30) 100%),url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:center}
+    .map-wrap{position:relative;width:100%;height:420px;min-height:360px;overflow:hidden;border-radius:20px;background:#E4DDD0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:480px}}
+    .hours-row{border-bottom:1px solid #E4DDD0}
+    .hours-row:last-child{border-bottom:0}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+  <header id="siteHeader" class="site-header">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-nowrap gap-3" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-copper text-cream flex items-center justify-center display font-extrabold text-lg">VV</span>
+        <span class="flex flex-col leading-none">
+          <span class="display text-lg sm:text-xl font-bold tracking-tight whitespace-nowrap">VilleVelo</span>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-white/80 mt-1 whitespace-nowrap">Bake Shop · Espresso</span>
+        </span>
+      </a>
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium whitespace-nowrap">
+        <a href="#menu" class="hover:text-[#F2C7A8] transition shrink-0">Morning Menu</a>
+        <a href="#gallery" class="hover:text-[#F2C7A8] transition shrink-0">The Shop</a>
+        <a href="#reviews" class="hover:text-[#F2C7A8] transition shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-[#F2C7A8] transition shrink-0">Visit &amp; Hours</a>
+      </div>
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="tel:+15035229310" class="inline-flex items-center gap-2 bg-copper text-cream px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#8A3A19] transition min-h-[44px]" style="color:#FFFDF8 !important">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="lg:hidden hidden">
+      <div class="px-6 py-6 flex flex-col gap-1 text-base">
+        <a href="#menu" class="mobile-link py-3 border-b border-white/10">Morning Menu</a>
+        <a href="#gallery" class="mobile-link py-3 border-b border-white/10">The Shop</a>
+        <a href="#reviews" class="mobile-link py-3 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-3">Visit &amp; Hours</a>
+        <a href="tel:+15035229310" class="mt-4 inline-flex justify-center items-center gap-2 bg-copper text-cream px-5 py-3 rounded-full font-semibold min-h-[48px]" style="color:#FFFDF8 !important">Call +1 503-522-9310</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero relative min-h-[92vh] flex items-end">
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-14 lg:pb-20 w-full">
+        <div class="max-w-3xl">
+          <p class="reveal text-[#F2C7A8] uppercase tracking-[0.28em] text-xs font-bold mb-5 flex items-center gap-3"><span class="w-9 h-px bg-[#F2C7A8]"></span>NE Portland · Open Daily 7 AM – 1 PM</p>
+          <h1 class="reveal display text-white text-4xl sm:text-6xl lg:text-[4.6rem] leading-[0.98] font-extrabold mb-6">Early oven, good espresso, <span class="text-[#F2C7A8]">easy morning.</span></h1>
+          <p class="reveal text-white/90 text-base sm:text-lg leading-relaxed max-w-xl mb-8">A quaint NE Portland bake shop with seating, warm scones fresh from the oven, hearty breakfast plates, and coffee poured with a friendly hello.</p>
+          <div class="reveal flex flex-wrap items-center gap-3 mb-9">
+            <a href="https://www.google.com/maps/place/VilleVelo+Bake+Shop+%26+Espresso/@45.5557304,-122.6504168,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a722406224c7:0x188aff634026a587!8m2!3d45.5557304!4d-122.6504168!16s%2Fg%2F11byl547hh?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-copper text-cream px-7 py-3.5 rounded-full font-semibold hover:bg-[#8A3A19] transition min-h-[48px]" style="color:#FFFDF8 !important">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+              Get Directions
+            </a>
+            <a href="#menu" class="inline-flex items-center gap-2 border border-white/50 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">See Morning Favorites</a>
+          </div>
+          <div class="reveal inline-flex flex-wrap items-center gap-4 bg-[#183B34]/75 glass border border-white/20 rounded-2xl px-5 py-3 text-white">
+            <div class="flex items-center gap-2">
+              <span class="text-[#F2C7A8]" aria-hidden="true">★★★★★</span>
+              <span class="display text-xl font-bold">4.9</span>
+            </div>
+            <span class="h-6 w-px bg-white/25 hidden sm:block"></span>
+            <span class="text-sm text-white/90"><strong>300 Google reviews</strong> · Friendly service, fresh bakes, reasonable prices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg-pine text-oat py-4 border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-7 gap-y-2 text-[11px] sm:text-xs font-medium tracking-[0.15em] uppercase">
+        <span>Blueberry Scone · Lemon Drizzle</span>
+        <span>Biscuits &amp; Gravy</span>
+        <span>Espresso &amp; Coffee</span>
+        <span>Quaint Bake Shop With Seating</span>
+      </div>
+    </div>
+
+    <section id="menu" class="py-20 lg:py-28 bg-oat">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <div class="lg:col-span-5 reveal">
+            <div class="relative">
+              <div class="aspect-[4/5] rounded-[24px] overflow-hidden bg-[#E4DDD0]">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80" alt="Fresh golden baked pastries" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="absolute -bottom-5 right-4 sm:right-8 bg-copper text-cream rounded-2xl px-6 py-4 shadow-lg max-w-[210px]" style="color:#FFFDF8 !important">
+                <p class="display text-3xl font-extrabold leading-none">7 AM</p>
+                <p class="text-xs mt-1.5 text-white/90 leading-snug">Doors open every morning, seven days a week.</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-7 reveal" style="transition-delay:.08s">
+            <p class="text-copper uppercase tracking-[0.25em] text-xs font-bold mb-4">From the Counter</p>
+            <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink leading-[1.06] mb-5">The morning lineup people talk about.</h2>
+            <p class="text-sage text-base sm:text-lg leading-relaxed mb-10 max-w-2xl">Guests on Google come back for fresh-out-of-the-oven scones, satisfying breakfast plates, and a good cup of coffee at reasonable prices.</p>
+            <ol class="divide-y divide-[#DCD4C4] border-y border-[#DCD4C4]">
+              <li class="py-5 flex gap-5 items-start">
+                <span class="display text-copper text-xl font-extrabold pt-0.5">01</span>
+                <div><h3 class="display text-xl sm:text-2xl font-bold text-ink mb-1">Blueberry Scone with Lemon Drizzle</h3><p class="text-sage text-sm sm:text-base leading-relaxed">Snagged fresh out of the oven when they open, and named by reviewers as a standout.</p></div>
+              </li>
+              <li class="py-5 flex gap-5 items-start">
+                <span class="display text-copper text-xl font-extrabold pt-0.5">02</span>
+                <div><h3 class="display text-xl sm:text-2xl font-bold text-ink mb-1">Breakfast Sandwich</h3><p class="text-sage text-sm sm:text-base leading-relaxed">A savory morning favorite guests describe as genuinely memorable.</p></div>
+              </li>
+              <li class="py-5 flex gap-5 items-start">
+                <span class="display text-copper text-xl font-extrabold pt-0.5">03</span>
+                <div><h3 class="display text-xl sm:text-2xl font-bold text-ink mb-1">Biscuits &amp; Gravy</h3><p class="text-sage text-sm sm:text-base leading-relaxed">Big biscuits with crust and creamy, well-seasoned sausage gravy.</p></div>
+              </li>
+              <li class="py-5 flex gap-5 items-start">
+                <span class="display text-copper text-xl font-extrabold pt-0.5">04</span>
+                <div><h3 class="display text-xl sm:text-2xl font-bold text-ink mb-1">Espresso &amp; Coffee</h3><p class="text-sage text-sm sm:text-base leading-relaxed">A warm cup to pair with something sweet, served with friendly service.</p></div>
+              </li>
+            </ol>
+            <p class="mt-6 text-xs text-sage">Offerings listed from publicly available Google Business details and review highlights.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-20 lg:py-24 bg-cream border-t border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10 reveal">
+          <div><p class="text-copper uppercase tracking-[0.25em] text-xs font-bold mb-3">Inside the Shop</p><h2 class="display text-3xl sm:text-4xl font-extrabold text-ink leading-tight">Small room, big morning energy.</h2></div>
+          <p class="text-sage max-w-md leading-relaxed">A quaint neighborhood bake shop with seating and takeaway, right on NE Prescott Street.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-12 gap-4 md:gap-5">
+          <div class="reveal group md:col-span-7 aspect-[16/10] rounded-2xl overflow-hidden bg-[#E4DDD0]">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=80" alt="Bakery display case with fresh baked goods" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="reveal group md:col-span-5 aspect-[16/10] md:aspect-auto rounded-2xl overflow-hidden bg-[#E4DDD0]" style="transition-delay:.06s">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80" alt="Morning breakfast plate" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="reveal group md:col-span-4 aspect-[4/3] rounded-2xl overflow-hidden bg-[#E4DDD0]">
+            <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=80" alt="Freshly poured coffee" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="reveal group md:col-span-4 aspect-[4/3] rounded-2xl overflow-hidden bg-[#E4DDD0]" style="transition-delay:.06s">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Fresh baked bread assortment" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+          <div class="reveal group md:col-span-4 aspect-[4/3] rounded-2xl overflow-hidden bg-[#E4DDD0]" style="transition-delay:.12s">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Freshly made breakfast sandwich" class="w-full h-full object-cover img-hover" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="py-20 lg:py-28 bg-pine text-cream">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+          <div class="lg:col-span-4 reveal">
+            <p class="text-[#F2C7A8] uppercase tracking-[0.25em] text-xs font-bold mb-4">Google Reviews</p>
+            <h2 class="display text-3xl sm:text-4xl font-extrabold leading-[1.06] mb-6">300 neighbors, <span class="text-[#F2C7A8]">4.9 stars.</span></h2>
+            <div class="flex items-end gap-3 mb-4">
+              <span class="display text-7xl font-extrabold text-[#F2C7A8] leading-none">4.9</span>
+              <div class="pb-1.5"><p class="text-[#F2C7A8] text-lg leading-none">★★★★★</p><p class="text-white/75 text-sm mt-1">300 Google reviews</p></div>
+            </div>
+            <p class="text-white/85 leading-relaxed mb-8">Guests praise the friendly service, fresh-out-of-the-oven scones, hearty breakfast plates, and coffee at reasonable prices.</p>
+            <a href="https://www.google.com/maps/place/VilleVelo+Bake+Shop+%26+Espresso/@45.5557304,-122.6504168,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a722406224c7:0x188aff634026a587!8m2!3d45.5557304!4d-122.6504168!16s%2Fg%2F11byl547hh?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-copper text-cream px-6 py-3.5 rounded-full font-semibold hover:bg-[#8A3A19] transition min-h-[48px]" style="color:#FFFDF8 !important">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+              Leave a Review
+            </a>
+          </div>
+          <div class="lg:col-span-8 grid gap-5 reveal" style="transition-delay:.08s">
+            <blockquote class="border border-white/15 rounded-2xl p-6 sm:p-8" style="background:rgba(255,255,255,.07)">
+              <p class="text-[#F2C7A8] mb-4">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Charming little spot with friendly service and delicious food and coffee. We got there as they opened and snagged a blueberry scone with lemon drizzle fresh out of the oven. The breakfast sandwich was so good I just kept saying "mhm" to myself while eating it.”</p>
+              <footer class="mt-4 text-xs text-white/65 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+            <blockquote class="border border-white/15 rounded-2xl p-6 sm:p-8" style="background:rgba(255,255,255,.07)">
+              <p class="text-[#F2C7A8] mb-4">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“I went for the biscuits &amp; gravy: Creamy, well-seasoned gravy generous with the sausage; big biscuits with a bit of crust--some of the best I've tried--and the prices are very reasonable.”</p>
+              <footer class="mt-4 text-xs text-white/65 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="py-20 lg:py-28 bg-oat">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+          <div class="reveal">
+            <p class="text-copper uppercase tracking-[0.25em] text-xs font-bold mb-4">Find Us</p>
+            <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink leading-[1.06] mb-4">A short ride to NE Prescott.</h2>
+            <p class="text-sage text-base sm:text-lg leading-relaxed mb-7">Drop in for coffee and a warm bake, or call ahead for takeaway. Doors open at 7 AM every day.</p>
+            <div class="bg-cream border border-line rounded-2xl p-6 sm:p-8">
+              <div class="space-y-5">
+                <div class="flex gap-4">
+                  <span class="w-10 h-10 rounded-full bg-[#E8E1D3] text-pine flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></span>
+                  <div><p class="font-bold text-ink mb-1">Address</p><p class="text-sage leading-relaxed">1465 NE Prescott St Ste B,<br>Portland, OR 97211, United States</p></div>
+                </div>
+                <div class="flex gap-4">
+                  <span class="w-10 h-10 rounded-full bg-[#E8E1D3] text-pine flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></span>
+                  <div><p class="font-bold text-ink mb-1">Phone</p><a href="tel:+15035229310" class="text-pine font-semibold hover:underline">+1 503-522-9310</a></div>
+                </div>
+                <div class="flex gap-4">
+                  <span class="w-10 h-10 rounded-full bg-[#E8E1D3] text-pine flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span>
+                  <div class="w-full"><p class="font-bold text-ink mb-2">Weekly Hours</p>
+                    <ul class="text-sage text-sm">
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Monday</span><span class="text-right">7 AM – 1 PM</span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Tuesday</span><span class="text-right">7 AM – 1 PM</span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Wednesday</span><span class="text-right">7 AM – 1 PM</span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Thursday</span><span class="text-right">7 AM – 1 PM <small class="block text-xs">(New Year's Eve hours might differ)</small></span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Friday</span><span class="text-right">7 AM – 1 PM <small class="block text-xs">(Christmas Day hours might differ)</small></span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Saturday</span><span class="text-right">7 AM – 1 PM</span></li>
+                      <li class="hours-row py-1.5 flex justify-between gap-3"><span>Sunday</span><span class="text-right">7 AM – 1 PM</span></li>
+                    </ul>
+                    <p class="text-xs text-sage mt-3">Holiday hours may differ.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/place/VilleVelo+Bake+Shop+%26+Espresso/@45.5557304,-122.6504168,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a722406224c7:0x188aff634026a587!8m2!3d45.5557304!4d-122.6504168!16s%2Fg%2F11byl547hh?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-pine text-cream px-6 py-3 rounded-full font-semibold hover:bg-[#102A25] transition min-h-[48px]" style="color:#FFFDF8 !important">Open in Google Maps</a>
+                <a href="tel:+15035229310" class="inline-flex items-center gap-2 border border-[#1E2723]/25 text-ink px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Tap to Call</a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.08s">
+            <div class="map-wrap">
+              <iframe title="VilleVelo Bake Shop & Espresso on Google Maps" src="https://www.google.com/maps?q=VilleVelo+Bake+Shop+%26+Espresso+1465+NE+Prescott+St+Ste+B+Portland+OR+97211&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#102A25] text-[#D6E3DC] pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-9 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4"><span class="w-10 h-10 rounded-full bg-copper text-cream flex items-center justify-center display font-extrabold" style="color:#FFFDF8 !important">VV</span><div><p class="display text-xl font-bold text-white leading-none">VilleVelo</p><p class="text-[10px] uppercase tracking-[0.22em] text-[#A8C2B7] mt-1">Bake Shop &amp; Espresso</p></div></div>
+          <p class="text-sm leading-relaxed text-[#BCD0C6] max-w-xs">A quaint NE Portland bake shop for scones, breakfast plates, and espresso.</p>
+          <a href="https://www.instagram.com/villevelobakeshop/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#F2C7A8] hover:underline">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <div><p class="text-white font-bold mb-4">Visit</p><p class="text-sm leading-relaxed text-[#BCD0C6]">1465 NE Prescott St Ste B<br>Portland, OR 97211<br>United States</p><a href="tel:+15035229310" class="inline-block mt-3 text-sm font-semibold text-[#F2C7A8] hover:underline">+1 503-522-9310</a></div>
+        <div><p class="text-white font-bold mb-4">Hours</p><p class="text-sm leading-relaxed text-[#BCD0C6]">Daily 7 AM – 1 PM<br><span class="text-[#9DB7AB] text-xs">Holiday hours may differ.</span></p><p class="text-xs text-[#9DB7AB] mt-3">Takeaway · Seating available</p></div>
+        <div><p class="text-white font-bold mb-4">Quick Links</p><ul class="space-y-2 text-sm text-[#BCD0C6]"><li><a href="#menu" class="hover:text-white">Morning Menu</a></li><li><a href="#gallery" class="hover:text-white">The Shop</a></li><li><a href="#reviews" class="hover:text-white">Google Reviews</a></li><li><a href="#visit" class="hover:text-white">Visit &amp; Hours</a></li><li><a href="https://www.google.com/maps/place/VilleVelo+Bake+Shop+%26+Espresso/@45.5557304,-122.6504168,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a722406224c7:0x188aff634026a587!8m2!3d45.5557304!4d-122.6504168!16s%2Fg%2F11byl547hh?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="hover:text-white">Google Maps ↗</a></li></ul></div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#9DB7AB]">
+        <p>© 2026 VilleVelo Bake Shop &amp; Espresso.</p>
+        <p class="md:text-right max-w-xl">Complimentary preview concept prepared for VilleVelo Bake Shop &amp; Espresso. Details shown come from public Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const header=document.getElementById('siteHeader');
+      const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>40);
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu'),icon=document.getElementById('menuIcon');
+      function closeMenu(){menu.classList.add('hidden');btn.setAttribute('aria-expanded','false');icon.innerHTML='<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';}
+      btn.addEventListener('click',()=>{
+        const open=menu.classList.contains('hidden');
+        menu.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',String(open));
+        icon.innerHTML=open?'<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>':'<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+      const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const els=document.querySelectorAll('.reveal');
+      if(reduce||!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('show'));}
+      else{const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});els.forEach(el=>io.observe(el));}
+    })();
+  </script>
+</body>
+</html>
