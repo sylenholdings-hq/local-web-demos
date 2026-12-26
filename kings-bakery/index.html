@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King's Bakery | Traditional Chinese Bakery on SE 82nd Ave, Portland</title>
+  <meta name="description" content="King's Bakery on SE 82nd Ave in Portland, OR. BBQ pork buns, curry buns, hotdog buns, custard buns, egg tarts and sweet bean bread. Tue–Sun 9 AM–6 PM, Mon closed. 4.5 stars, 237 Google reviews.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#16283A',
+            gold: '#F3C969',
+            ivory: '#FFFBF2',
+            ink: '#1E2A36',
+            slate: '#566675',
+            brass: '#B98A32'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--navy:#16283A;--gold:#F3C969;--ivory:#FFFBF2;--ink:#1E2A36;--slate:#566675;--brass:#B98A32;--line:#E4DFD2}
+    html{scroll-behavior:smooth}
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:#FFFBF2;color:#1E2A36;margin:0}
+    .display{font-family:'Playfair Display',serif;letter-spacing:-0.02em}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)}.group:hover .img-hover{transform:scale(1.04)}
+    .bg-navy{background-color:#16283A !important}.text-navy{color:#16283A !important}.border-navy{border-color:#16283A !important}
+    .bg-gold{background-color:#F3C969 !important}.text-gold{color:#F3C969 !important}.border-gold{border-color:#F3C969 !important}
+    .bg-ivory{background-color:#FFFBF2 !important}.text-ivory{color:#FFFBF2 !important}.border-ivory{border-color:#FFFBF2 !important}
+    .bg-ink{background-color:#1E2A36 !important}.text-ink{color:#1E2A36 !important}.border-ink{border-color:#1E2A36 !important}
+    .text-slate{color:#566675 !important}.text-brass{color:#8A631C !important}.border-line{border-color:#E4DFD2 !important}
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;color:#fff;background:linear-gradient(180deg,rgba(10,20,30,.88) 0%,rgba(10,20,30,.40) 80%,rgba(10,20,30,0) 100%);border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:rgba(22,40,58,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(243,201,105,.22);box-shadow:0 10px 30px rgba(10,20,30,.26)}
+    .site-header a,.site-header button{color:#fff}
+    .site-header #mobileMenu{background:rgba(22,40,58,.99);border-top:1px solid rgba(243,201,105,.22)}
+    .hero{background-image:linear-gradient(180deg,rgba(10,20,30,.52) 0%,rgba(10,20,30,0) 140px,rgba(10,20,30,.35) 100%),linear-gradient(100deg,#16283A 0%,#16283A 46%,rgba(22,40,58,.82) 62%,rgba(22,40,58,.42) 100%),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:right center}
+    .crown{width:48px;height:48px;border:1.5px solid #F3C969;color:#F3C969;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:24px;border-radius:50%}
+    .map-wrap{position:relative;width:100%;height:420px;min-height:360px;overflow:hidden;border-radius:20px;background:#E4DFD2}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:480px}}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+  <header id="siteHeader" class="site-header">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-nowrap gap-3" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="crown shrink-0">K</span>
+        <span class="flex flex-col leading-none">
+          <span class="display text-xl sm:text-2xl font-bold tracking-tight whitespace-nowrap">King's Bakery</span>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-[#F3C969] mt-1 whitespace-nowrap">SE 82nd Ave · Portland</span>
+        </span>
+      </a>
+      <div class="hidden lg:flex items-center gap-7 text-sm font-semibold whitespace-nowrap">
+        <a href="#buncase" class="hover:text-[#F3C969] transition shrink-0">The Bun Case</a>
+        <a href="#reviews" class="hover:text-[#F3C969] transition shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-[#F3C969] transition shrink-0">Visit &amp; Hours</a>
+      </div>
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="tel:+15037720955" class="inline-flex items-center gap-2 bg-gold text-navy px-5 py-2.5 rounded-full text-sm font-bold hover:bg-[#E3B854] transition min-h-[44px]">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="lg:hidden hidden">
+      <div class="px-6 py-6 flex flex-col gap-1 text-base">
+        <a href="#buncase" class="mobile-link py-3 border-b border-white/10">The Bun Case</a>
+        <a href="#reviews" class="mobile-link py-3 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-3">Visit &amp; Hours</a>
+        <a href="tel:+15037720955" class="mt-4 inline-flex justify-center items-center gap-2 bg-gold text-navy px-5 py-3 rounded-full font-bold min-h-[48px]">Call +1 503-772-0955</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero relative min-h-[92vh] flex items-center">
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-32 pb-16 w-full">
+        <div class="max-w-2xl">
+          <p class="reveal text-[#F3C969] uppercase tracking-[0.3em] text-xs font-bold mb-5 flex items-center gap-3"><span class="w-9 h-px bg-[#F3C969]"></span>SE 82nd Ave · Traditional Chinese Bakery</p>
+          <h1 class="reveal display text-white text-4xl sm:text-6xl lg:text-[4.6rem] leading-[1.02] font-bold mb-6">A case full of buns, <span class="italic text-[#F3C969]">a neighborhood classic.</span></h1>
+          <p class="reveal text-white/90 text-base sm:text-lg leading-relaxed max-w-xl mb-8">Fresh BBQ pork buns, curry buns, hotdog buns, custard buns, egg tarts and sweet bean bread at great prices on SE 82nd Ave.</p>
+          <div class="reveal flex flex-wrap items-center gap-3 mb-9">
+            <a href="https://www.google.com/maps/place/King's+Bakery/@45.505712,-122.5784081,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a04d71a3c87f:0xbfb01b1037de4853!8m2!3d45.505712!4d-122.5784081!16s%2Fg%2F1tdn3t99?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold text-navy px-7 py-3.5 rounded-full font-bold hover:bg-[#E3B854] transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+              Get Directions
+            </a>
+            <a href="#buncase" class="inline-flex items-center gap-2 border border-[#F3C969]/60 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Explore the Bun Case</a>
+          </div>
+          <div class="reveal inline-flex flex-wrap items-center gap-4 bg-[#16283A]/75 glass border border-[#F3C969]/30 rounded-2xl px-5 py-3 text-white">
+            <span class="text-[#F3C969]" aria-hidden="true">★★★★★</span>
+            <span class="display text-2xl font-bold text-[#F3C969]">4.5</span>
+            <span class="h-6 w-px bg-white/25 hidden sm:block"></span>
+            <span class="text-sm text-white/90"><strong>237 Google reviews</strong> · Amazing buns, fillings &amp; prices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg-navy text-[#F3C969] py-4 border-y border-[#F3C969]/25">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-2 text-[11px] sm:text-xs font-bold tracking-[0.16em] uppercase">
+        <span>Traditional Chinese Bakery</span><span>Tue–Sun 9 AM – 6 PM</span><span>Monday Closed</span><span>Takeaway</span>
+      </div>
+    </div>
+
+    <section id="buncase" class="py-20 lg:py-28 bg-ivory">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 reveal">
+          <div><p class="text-brass uppercase tracking-[0.26em] text-xs font-bold mb-4">The Bun Case</p><h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight">Pick a few, <span class="italic text-brass">walk out happy.</span></h2></div>
+          <p class="text-slate max-w-md leading-relaxed">An assortment of baked goods ready to select from, praised by Google reviewers for fresh buns, generous fillings, and great prices.</p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-12 gap-4 lg:gap-5">
+          <div class="reveal group lg:col-span-7 aspect-[4/3] rounded-[20px] overflow-hidden bg-[#E4DFD2] relative">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=80" alt="Golden freshly baked buns and pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(22,40,58,.85) 100%)"></div>
+            <div class="absolute bottom-4 left-5 right-5 text-white"><p class="text-[10px] uppercase tracking-[0.22em] text-[#F3C969] font-bold">Baked Favorites</p><p class="display text-xl sm:text-2xl font-semibold">BBQ Pork Buns &amp; BBQ Steamed Bun</p></div>
+          </div>
+          <div class="reveal group lg:col-span-5 aspect-[4/3] lg:aspect-auto rounded-[20px] overflow-hidden bg-[#E4DFD2] relative" style="transition-delay:.06s">
+            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80" alt="Fresh baked bread close up" class="w-full h-full object-cover img-hover" loading="lazy">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(22,40,58,.85) 100%)"></div>
+            <div class="absolute bottom-4 left-5 right-5 text-white"><p class="text-[10px] uppercase tracking-[0.22em] text-[#F3C969] font-bold">Sweet &amp; Soft</p><p class="display text-xl sm:text-2xl font-semibold">Custard Buns</p></div>
+          </div>
+          <div class="reveal group lg:col-span-4 aspect-[4/3] rounded-[20px] overflow-hidden bg-[#E4DFD2] relative">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80" alt="Assorted bakery sweets and tarts" class="w-full h-full object-cover img-hover" loading="lazy">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(22,40,58,.85) 100%)"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white"><p class="display text-lg sm:text-xl font-semibold">Egg Tart</p></div>
+          </div>
+          <div class="reveal group lg:col-span-4 aspect-[4/3] rounded-[20px] overflow-hidden bg-[#E4DFD2] relative" style="transition-delay:.06s">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Fresh bread assortment" class="w-full h-full object-cover img-hover" loading="lazy">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(22,40,58,.85) 100%)"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white"><p class="display text-lg sm:text-xl font-semibold">Sweet Bean Bread</p></div>
+          </div>
+          <div class="reveal group lg:col-span-4 aspect-[4/3] rounded-[20px] overflow-hidden bg-[#E4DFD2] relative" style="transition-delay:.12s">
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80" alt="Sweet pastries and filled buns" class="w-full h-full object-cover img-hover" loading="lazy">
+            <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(22,40,58,.85) 100%)"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white"><p class="display text-lg sm:text-xl font-semibold">Curry &amp; Hotdog Buns</p></div>
+          </div>
+        </div>
+        <div class="mt-8 grid sm:grid-cols-2 gap-4 reveal">
+          <div class="bg-navy text-white rounded-[18px] p-6"><p class="text-[#F3C969] uppercase tracking-[0.22em] text-xs font-bold mb-2">Sweet Coconut Custard Buns</p><p class="text-white/85 text-sm leading-relaxed">One of the fillings reviewers singled out on a mixed box of buns.</p></div>
+          <div class="bg-navy text-white rounded-[18px] p-6"><p class="text-[#F3C969] uppercase tracking-[0.22em] text-xs font-bold mb-2">Takeaway on SE 82nd</p><p class="text-white/85 text-sm leading-relaxed">Pick up an assortment from the case, open Tuesday through Sunday.</p></div>
+        </div>
+        <p class="mt-8 text-xs text-slate reveal">Offerings listed from publicly available Google Business details and review highlights.</p>
+      </div>
+    </section>
+
+    <section id="reviews" class="py-20 lg:py-28 bg-navy text-ivory">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5 reveal">
+            <p class="text-[#F3C969] uppercase tracking-[0.26em] text-xs font-bold mb-4">Google Reviews</p>
+            <h2 class="display text-3xl sm:text-4xl font-bold leading-tight mb-5">Amazing buns, <span class="italic text-[#F3C969]">amazing price.</span></h2>
+            <div class="flex items-end gap-3 mb-4"><span class="display text-7xl font-bold text-[#F3C969] leading-none">4.5</span><div class="pb-1"><p class="text-[#F3C969] text-lg leading-none">★★★★★</p><p class="text-white/80 text-sm mt-1">237 Google reviews</p></div></div>
+            <p class="text-white/90 leading-relaxed mb-8">Guests praise the fresh assortment of BBQ pork buns, curry buns, hotdog buns, custard buns, egg tarts, and sweet bean bread at great prices.</p>
+            <a href="https://www.google.com/maps/place/King's+Bakery/@45.505712,-122.5784081,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a04d71a3c87f:0xbfb01b1037de4853!8m2!3d45.505712!4d-122.5784081!16s%2Fg%2F1tdn3t99?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold text-navy px-6 py-3.5 rounded-full font-bold hover:bg-[#E3B854] transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+              Leave a Review
+            </a>
+          </div>
+          <div class="lg:col-span-7 grid gap-5 reveal" style="transition-delay:.08s">
+            <blockquote class="rounded-[20px] p-6 sm:p-8 border border-[#F3C969]/25" style="background:rgba(255,251,242,.06)">
+              <p class="text-[#F3C969] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Recently checked out this bakery. Had an assortment of baked goods including a bbq steamed bun, custard bun, egg tart and sweet bean bread. All delicious definitely worth checking out if in the area.”</p>
+              <footer class="mt-4 text-xs text-white/65 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+            <blockquote class="rounded-[20px] p-6 sm:p-8 border border-[#F3C969]/25" style="background:rgba(255,251,242,.06)">
+              <p class="text-[#F3C969] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Amazing buns, amazing price, and amazing fillings. We were able to try the BBQ Pork Buns, Curry Buns, Hotdog Buns, and sweet coconut Custard Buns. They were all ready to select from when we arrived, and walked out satisfied.”</p>
+              <footer class="mt-4 text-xs text-white/65 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="py-20 lg:py-28 bg-ivory">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+          <div class="reveal">
+            <p class="text-brass uppercase tracking-[0.26em] text-xs font-bold mb-4">Visit King's Bakery</p>
+            <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight mb-4">Find us on SE 82nd Ave.</h2>
+            <p class="text-slate text-base sm:text-lg leading-relaxed mb-7">Drop by Tuesday through Sunday between 9 AM and 6 PM for a fresh assortment of Chinese bakery favorites.</p>
+            <div class="bg-white border border-line rounded-[20px] p-6 sm:p-8">
+              <div class="space-y-5">
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3C969]/25 text-navy flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></span><div><p class="font-bold text-ink mb-1">Address</p><p class="text-slate leading-relaxed">2346 SE 82nd Ave,<br>Portland, OR 97216, United States</p></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3C969]/25 text-navy flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></span><div><p class="font-bold text-ink mb-1">Phone</p><a href="tel:+15037720955" class="text-brass font-bold hover:underline">+1 503-772-0955</a></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3C969]/25 text-navy flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div class="w-full"><p class="font-bold text-ink mb-2">Weekly Hours</p>
+                  <ul class="text-slate text-sm">
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Monday</span><span class="text-brass font-semibold">Closed</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Tuesday</span><span>9 AM – 6 PM</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Wednesday</span><span>9 AM – 6 PM</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Thursday</span><span class="text-right">9 AM – 6 PM <small class="block text-xs">(New Year's Eve hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Friday</span><span class="text-right">9 AM – 6 PM <small class="block text-xs">(Christmas Day hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Saturday</span><span>9 AM – 6 PM</span></li>
+                    <li class="py-1.5 flex justify-between gap-3"><span>Sunday</span><span>9 AM – 6 PM</span></li>
+                  </ul>
+                  <p class="text-xs text-slate mt-3">Holiday hours may differ. Takeaway.</p>
+                </div></div>
+              </div>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/place/King's+Bakery/@45.505712,-122.5784081,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a04d71a3c87f:0xbfb01b1037de4853!8m2!3d45.505712!4d-122.5784081!16s%2Fg%2F1tdn3t99?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-navy text-ivory px-6 py-3 rounded-full font-bold hover:bg-[#0E1B28] transition min-h-[48px]" style="color:#FFFBF2 !important">Open in Google Maps</a>
+                <a href="tel:+15037720955" class="inline-flex items-center gap-2 border border-[#1E2A36]/25 text-ink px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Tap to Call</a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.08s">
+            <div class="map-wrap">
+              <iframe title="King's Bakery on Google Maps" src="https://www.google.com/maps?q=King%27s+Bakery+2346+SE+82nd+Ave+Portland+OR+97216&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#0E1B28] text-[#C6D2DE] pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-9 pb-10 border-b border-white/10">
+        <div><div class="flex items-center gap-3 mb-4"><span class="crown shrink-0">K</span><div><p class="display text-2xl font-bold text-white leading-none">King's Bakery</p><p class="text-[10px] uppercase tracking-[0.22em] text-[#F3C969] mt-1">SE 82nd Ave · Portland</p></div></div><p class="text-sm leading-relaxed text-[#B5C4D3] max-w-xs">Traditional Chinese bakery favorites, fresh from the bun case on SE 82nd Ave.</p></div>
+        <div><p class="text-white font-bold mb-4">Visit</p><p class="text-sm leading-relaxed text-[#B5C4D3]">2346 SE 82nd Ave<br>Portland, OR 97216<br>United States</p><a href="tel:+15037720955" class="inline-block mt-3 text-sm font-semibold text-[#F3C969] hover:underline">+1 503-772-0955</a></div>
+        <div><p class="text-white font-bold mb-4">Hours</p><p class="text-sm leading-relaxed text-[#B5C4D3]">Tue–Sun 9 AM – 6 PM<br>Monday Closed<br><span class="text-xs text-[#93A6B8]">Holiday hours may differ.</span></p><p class="text-xs text-[#93A6B8] mt-3">Takeaway</p></div>
+        <div><p class="text-white font-bold mb-4">Quick Links</p><ul class="space-y-2 text-sm text-[#B5C4D3]"><li><a href="#buncase" class="hover:text-white">The Bun Case</a></li><li><a href="#reviews" class="hover:text-white">Google Reviews</a></li><li><a href="#visit" class="hover:text-white">Visit &amp; Hours</a></li><li><a href="https://www.google.com/maps/place/King's+Bakery/@45.505712,-122.5784081,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a04d71a3c87f:0xbfb01b1037de4853!8m2!3d45.505712!4d-122.5784081!16s%2Fg%2F1tdn3t99?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="hover:text-white">Google Maps ↗</a></li></ul></div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#93A6B8]">
+        <p>© 2026 King's Bakery.</p>
+        <p class="md:text-right max-w-xl">Complimentary preview concept prepared for King's Bakery. Details shown come from public Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const header=document.getElementById('siteHeader');
+      const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>40);
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu'),icon=document.getElementById('menuIcon');
+      function closeMenu(){menu.classList.add('hidden');btn.setAttribute('aria-expanded','false');icon.innerHTML='<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';}
+      btn.addEventListener('click',()=>{
+        const open=menu.classList.contains('hidden');
+        menu.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',String(open));
+        icon.innerHTML=open?'<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>':'<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+      const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const els=document.querySelectorAll('.reveal');
+      if(reduce||!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('show'));}
+      else{const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});els.forEach(el=>io.observe(el));}
+    })();
+  </script>
+</body>
+</html>
