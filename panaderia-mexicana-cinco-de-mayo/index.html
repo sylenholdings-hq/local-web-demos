@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panaderia Mexicana Cinco de Mayo | Mexican Bakery &amp; Market in Portland, OR</title>
+  <meta name="description" content="Panaderia Mexicana Cinco de Mayo in Portland, OR. Fresh pan dulce, tres leches cake, tortillas, tamales, burritos, tortas and tacos. Open daily 9 AM–8 PM. 4.4 stars, 546 Google reviews.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crema: '#FFF6EA',
+            terra: '#9B3B24',
+            cacao: '#2E1A13',
+            marigold: '#D99A2B',
+            mole: '#6A4C3D'
+          },
+          fontFamily: {
+            display: ['Fraunces', 'serif'],
+            body: ['"Source Sans 3"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--crema:#FFF6EA;--terra:#9B3B24;--cacao:#2E1A13;--marigold:#D99A2B;--mole:#6A4C3D;--blanco:#FFFDF9;--borde:#E8D5C0}
+    html{scroll-behavior:smooth}
+    body{font-family:'Source Sans 3',sans-serif;background:#FFF6EA;color:#2E1A13;margin:0}
+    .display{font-family:Fraunces,serif;letter-spacing:-0.025em}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)}.group:hover .img-hover{transform:scale(1.04)}
+    .bg-crema{background-color:#FFF6EA !important}.text-crema{color:#FFF6EA !important}.border-crema{border-color:#FFF6EA !important}
+    .bg-terra{background-color:#9B3B24 !important}.text-terra{color:#9B3B24 !important}.border-terra{border-color:#9B3B24 !important}
+    .bg-cacao{background-color:#2E1A13 !important}.text-cacao{color:#2E1A13 !important}.border-cacao{border-color:#2E1A13 !important}
+    .bg-marigold{background-color:#D99A2B !important}.text-marigold{color:#D99A2B !important}.border-marigold{border-color:#D99A2B !important}
+    .text-mole{color:#6A4C3D !important}.bg-blanco{background-color:#FFFDF9 !important}.border-borde{border-color:#E8D5C0 !important}
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;color:#2A1C16;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,color .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header a,.site-header button{color:#2A1C16;transition:color .3s ease}
+    .site-header .logo-mark{background:#8F3420 !important;color:#FFF8F0 !important}
+    .site-header .logo-sub{color:#5C3E34 !important}
+    .site-header .call-cta{background:#8F3420 !important;color:#FFFFFF !important}
+    .site-header #mobileMenu{background:rgba(255,248,240,.98);border-top:1px solid #EADBCB;color:#2A1C16}
+    .site-header #mobileMenu a,.site-header #mobileMenu .mobile-link{color:#2A1C16}
+    .site-header #mobileMenu .mobile-link{border-color:#EADBCB !important}
+    .site-header.is-scrolled{background:rgba(255,248,240,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #E8D8C8;box-shadow:0 8px 28px rgba(42,28,22,.08);color:#2A1C16}
+    .site-header.is-scrolled a,.site-header.is-scrolled button{color:#2A1C16}
+    .site-header.is-scrolled .logo-mark{background:#8F3420 !important;color:#FFF8F0 !important}
+    .site-header.is-scrolled .logo-sub{color:#5C3E34 !important}
+    .site-header.is-scrolled .call-cta{background:#8F3420 !important;color:#FFFFFF !important}
+    .site-header.is-scrolled #mobileMenu{background:rgba(255,248,240,.98);border-top:1px solid #EADBCB;color:#2A1C16}
+    .site-header.is-scrolled #mobileMenu a,.site-header.is-scrolled #mobileMenu .mobile-link{color:#2A1C16}
+    .site-header.is-scrolled #mobileMenu .mobile-link{border-color:#EADBCB !important}
+    .arch{position:relative;border-radius:220px 220px 24px 24px;overflow:hidden}
+    .papel-strip{height:14px;background:repeating-linear-gradient(90deg,#9B3B24 0 16px,#D99A2B 16px 24px,#FFF6EA 24px 32px,#9B3B24 32px 48px)}
+    .ledger-row{border-bottom:1px dashed #DFC8B0}
+    .ledger-row:last-child{border-bottom:0}
+    .map-wrap{position:relative;width:100%;height:420px;min-height:360px;overflow:hidden;border-radius:20px;background:#E8D5C0}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:480px}}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+  <header id="siteHeader" class="site-header">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-nowrap gap-3" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="logo-mark w-10 h-10 rounded-full bg-marigold text-cacao flex items-center justify-center display font-bold text-lg">5</span>
+        <span class="flex flex-col leading-none">
+          <span class="display text-lg sm:text-xl font-bold tracking-tight whitespace-nowrap">Cinco de Mayo</span>
+          <span class="logo-sub text-[10px] uppercase tracking-[0.22em] text-white/85 mt-1 whitespace-nowrap">Panadería · Portland</span>
+        </span>
+      </a>
+      <div class="hidden lg:flex items-center gap-7 text-sm font-semibold whitespace-nowrap">
+        <a href="#counter" class="hover:text-[#F6D58B] transition shrink-0">What We Make</a>
+        <a href="#market" class="hover:text-[#F6D58B] transition shrink-0">The Panadería</a>
+        <a href="#reviews" class="hover:text-[#F6D58B] transition shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-[#F6D58B] transition shrink-0">Visit &amp; Hours</a>
+      </div>
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="tel:+19712061200" class="call-cta inline-flex items-center gap-2 bg-[#8F3420] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#7A2C1B] transition min-h-[44px]" style="color:#FFFFFF !important">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="lg:hidden hidden">
+      <div class="px-6 py-6 flex flex-col gap-1 text-base">
+        <a href="#counter" class="mobile-link py-3 border-b border-[#E8D5C0]">What We Make</a>
+        <a href="#market" class="mobile-link py-3 border-b border-[#E8D5C0]">The Panadería</a>
+        <a href="#reviews" class="mobile-link py-3 border-b border-[#E8D5C0]">Reviews</a>
+        <a href="#visit" class="mobile-link py-3">Visit &amp; Hours</a>
+        <a href="tel:+19712061200" class="mt-4 inline-flex justify-center items-center gap-2 bg-terra text-crema px-5 py-3 rounded-full font-semibold min-h-[48px]" style="color:#FFFFFF !important">Call +1 971-206-1200</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="relative bg-crema pt-20 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-16 lg:pb-24">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 reveal">
+            <p class="text-terra uppercase tracking-[0.26em] text-xs font-bold mb-5 flex items-center gap-3"><span class="w-8 h-px bg-terra"></span>SE 32nd Ave · Mexican Panadería &amp; Market</p>
+            <h1 class="display text-cacao text-4xl sm:text-5xl lg:text-[4rem] font-bold leading-[1.02] mb-6">Pan dulce, warm tortillas, <span class="italic text-terra">y algo rico.</span></h1>
+            <p class="text-mole text-base sm:text-lg leading-relaxed max-w-xl mb-8">A snug Mexican bakery and market in Portland making fresh bread, tortillas, tamales, burritos, and generous tortas, with a few tables to sit and enjoy them.</p>
+            <div class="flex flex-wrap items-center gap-3 mb-8">
+              <a href="https://www.google.com/maps/place/Panaderia+Mexicana+Cinco+de+Mayo/@45.4622526,-122.6295028,17z/data=!3m1!4b1!4m6!3m5!1s0x54950aca69466b79:0x6ab13471e2ec28d7!8m2!3d45.4622526!4d-122.6295028!16s%2Fg%2F1tcvtkpn?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-terra text-crema px-7 py-3.5 rounded-full font-semibold hover:bg-[#822E1A] transition min-h-[48px]" style="color:#FFFDF9 !important">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+                Get Directions
+              </a>
+              <a href="tel:+19712061200" class="inline-flex items-center gap-2 border border-[#2E1A13]/25 text-cacao px-7 py-3.5 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Call the Bakery</a>
+            </div>
+            <div class="inline-flex flex-wrap items-center gap-4 bg-blanco border border-borde rounded-2xl px-5 py-3">
+              <span class="text-marigold text-lg" aria-hidden="true">★★★★★</span>
+              <span class="display text-2xl font-bold text-cacao">4.4</span>
+              <span class="h-6 w-px bg-[#E8D5C0] hidden sm:block"></span>
+              <span class="text-sm text-mole"><strong class="text-cacao">546 Google reviews</strong> · Fresh baked bread, big pan dulce selection</span>
+            </div>
+          </div>
+          <div class="lg:col-span-6 reveal" style="transition-delay:.08s">
+            <div class="relative max-w-lg mx-auto">
+              <div class="arch aspect-[4/5] bg-[#E8D5C0]">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=1200&q=80" alt="Fresh sweet bread and baked treats in a panadería" class="w-full h-full object-cover">
+              </div>
+              <div class="absolute -bottom-5 -left-2 sm:-left-6 bg-marigold text-cacao rounded-2xl px-6 py-4 shadow-lg">
+                <p class="display text-xl font-bold leading-tight">Open Every Day</p>
+                <p class="text-sm font-semibold">9 AM – 8 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="papel-strip" aria-hidden="true"></div>
+    </section>
+
+    <section id="counter" class="py-20 lg:py-28 bg-blanco">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-terra uppercase tracking-[0.26em] text-xs font-bold mb-4">From the Counter</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-cacao leading-tight mb-4">Sweet bread and savory favorites, all in one place.</h2>
+          <p class="text-mole text-base sm:text-lg leading-relaxed">A look at the highlights guests mention most in public Google reviews and the business listing.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+          <div class="reveal">
+            <div class="aspect-[16/9] rounded-2xl overflow-hidden bg-[#E8D5C0] mb-6 group">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80" alt="Golden freshly baked sweet bread and pastries" class="w-full h-full object-cover img-hover" loading="lazy">
+            </div>
+            <p class="text-terra uppercase tracking-[0.22em] text-xs font-bold mb-3">Pan Dulce &amp; Sweets</p>
+            <div class="ledger-row py-4"><h3 class="display text-2xl font-semibold text-cacao">Pan Dulce</h3><p class="text-mole text-sm mt-1">A big selection of fresh baked sweet bread.</p></div>
+            <div class="ledger-row py-4"><h3 class="display text-2xl font-semibold text-cacao">Tres Leches Cake</h3><p class="text-mole text-sm mt-1">A classic sweet finish from the bakery case.</p></div>
+          </div>
+          <div class="reveal" style="transition-delay:.08s">
+            <div class="aspect-[16/9] rounded-2xl overflow-hidden bg-[#E8D5C0] mb-6 group">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=80" alt="Fresh savory Mexican food" class="w-full h-full object-cover img-hover" loading="lazy">
+            </div>
+            <p class="text-terra uppercase tracking-[0.22em] text-xs font-bold mb-3">Made Fresh for Meals</p>
+            <div class="ledger-row py-4"><h3 class="display text-2xl font-semibold text-cacao">Fresh Tortillas, Tamales &amp; Burritos</h3><p class="text-mole text-sm mt-1">Made fresh daily in the market side of the shop.</p></div>
+            <div class="ledger-row py-4"><h3 class="display text-2xl font-semibold text-cacao">Tortas on Fluffy Bread</h3><p class="text-mole text-sm mt-1">Generous portions with plenty of meat, without being greasy.</p></div>
+            <div class="ledger-row py-4"><h3 class="display text-2xl font-semibold text-cacao">Tacos with Salsa Options</h3><p class="text-mole text-sm mt-1">Pick your salsa to go with your order.</p></div>
+          </div>
+        </div>
+        <p class="mt-8 text-xs text-mole reveal">Menu highlights are based on publicly listed Google Business information and review themes.</p>
+      </div>
+    </section>
+
+    <section id="market" class="py-20 lg:py-24 bg-crema border-t border-borde">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-7 grid grid-cols-2 gap-4 reveal">
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-[#E8D5C0] group"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=700&q=80" alt="Bakery display with fresh baked goods" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-[#E8D5C0] mt-8 group"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Fresh bread loaves and baked staples" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          </div>
+          <div class="lg:col-span-5 reveal" style="transition-delay:.08s">
+            <p class="text-terra uppercase tracking-[0.26em] text-xs font-bold mb-4">The Panadería</p>
+            <h2 class="display text-3xl sm:text-4xl font-bold text-cacao leading-tight mb-5">A snug neighborhood market with a warm oven.</h2>
+            <p class="text-mole text-base sm:text-lg leading-relaxed mb-5">Reviewers describe Panaderia Mexicana Cinco de Mayo as a snug Mexican market and bakery: fresh tortillas, tamales, burritos, and sweet bread, with a few tables and seats if you want to stay a while.</p>
+            <div class="bg-blanco border border-borde rounded-2xl p-5 flex items-center gap-4">
+              <span class="w-11 h-11 rounded-full bg-marigold/20 text-terra flex items-center justify-center display text-xl font-bold">✓</span>
+              <div><p class="font-bold text-cacao">Takeaway &amp; a few tables</p><p class="text-sm text-mole">Open daily 9 AM – 8 PM on SE 32nd Ave.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="py-20 lg:py-28 bg-terra text-crema">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-4 reveal">
+            <p class="text-[#F8DFA5] uppercase tracking-[0.26em] text-xs font-bold mb-4">Google Reviews</p>
+            <h2 class="display text-3xl sm:text-4xl font-bold leading-tight mb-6">546 reviews, <span class="text-[#F8DFA5]">4.4 stars.</span></h2>
+            <div class="flex items-end gap-3 mb-4"><span class="display text-7xl font-bold text-[#F8DFA5] leading-none">4.4</span><div class="pb-1"><p class="text-[#F8DFA5] text-lg leading-none">★★★★★</p><p class="text-white/80 text-sm mt-1">546 Google reviews</p></div></div>
+            <p class="text-white/90 leading-relaxed mb-8">Guests highlight good service, fresh baked bread, generous tortas, and a big selection of pan dulce.</p>
+            <a href="https://www.google.com/maps/place/Panaderia+Mexicana+Cinco+de+Mayo/@45.4622526,-122.6295028,17z/data=!3m1!4b1!4m6!3m5!1s0x54950aca69466b79:0x6ab13471e2ec28d7!8m2!3d45.4622526!4d-122.6295028!16s%2Fg%2F1tcvtkpn?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-marigold text-cacao px-6 py-3.5 rounded-full font-bold hover:bg-[#C6881E] transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+              Leave a Review
+            </a>
+          </div>
+          <div class="lg:col-span-8 grid gap-5 reveal" style="transition-delay:.08s">
+            <blockquote class="rounded-2xl p-6 sm:p-8 border border-white/20" style="background:rgba(46,26,19,.28)">
+              <p class="text-[#F8DFA5] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Very good service and have a great variety of products fresh baked bread”</p>
+              <footer class="mt-4 text-xs text-white/70 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+            <blockquote class="rounded-2xl p-6 sm:p-8 border border-white/20" style="background:rgba(46,26,19,.28)">
+              <p class="text-[#F8DFA5] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Really good tortas on fluffy bread. Comes with a lot of meat but isn't greasy. Large portions for a good price. The cubana was great.”</p>
+              <footer class="mt-4 text-xs text-white/70 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="py-20 lg:py-28 bg-crema">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+          <div class="reveal">
+            <p class="text-terra uppercase tracking-[0.26em] text-xs font-bold mb-4">Visit Us</p>
+            <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-cacao leading-tight mb-4">Come by for something fresh.</h2>
+            <p class="text-mole text-base sm:text-lg leading-relaxed mb-7">Find us on SE 32nd Ave in Portland, open every day from 9 AM to 8 PM.</p>
+            <div class="bg-blanco border border-borde rounded-2xl p-6 sm:p-8">
+              <div class="space-y-5">
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3E2CF] text-terra flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></span><div><p class="font-bold text-cacao mb-1">Address</p><p class="text-mole leading-relaxed">8416 SE 32nd Ave,<br>Portland, OR 97222, United States</p></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3E2CF] text-terra flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></span><div><p class="font-bold text-cacao mb-1">Phone</p><a href="tel:+19712061200" class="text-terra font-semibold hover:underline">+1 971-206-1200</a></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-[#F3E2CF] text-terra flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div class="w-full"><p class="font-bold text-cacao mb-2">Weekly Hours</p>
+                  <ul class="text-mole text-sm">
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Monday</span><span>9 AM – 8 PM</span></li>
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Tuesday</span><span>9 AM – 8 PM</span></li>
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Wednesday</span><span>9 AM – 8 PM</span></li>
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Thursday</span><span class="text-right">9 AM – 8 PM <small class="block text-xs">(New Year's Eve hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Friday</span><span class="text-right">9 AM – 8 PM <small class="block text-xs">(Christmas Day hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-[#E8D5C0] flex justify-between gap-3"><span>Saturday</span><span>9 AM – 8 PM</span></li>
+                    <li class="py-1.5 flex justify-between gap-3"><span>Sunday</span><span>9 AM – 8 PM</span></li>
+                  </ul>
+                  <p class="text-xs text-mole mt-3">Holiday hours may differ.</p>
+                </div></div>
+              </div>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/place/Panaderia+Mexicana+Cinco+de+Mayo/@45.4622526,-122.6295028,17z/data=!3m1!4b1!4m6!3m5!1s0x54950aca69466b79:0x6ab13471e2ec28d7!8m2!3d45.4622526!4d-122.6295028!16s%2Fg%2F1tcvtkpn?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-terra text-crema px-6 py-3 rounded-full font-semibold hover:bg-[#822E1A] transition min-h-[48px]" style="color:#FFFDF9 !important">Open in Google Maps</a>
+                <a href="tel:+19712061200" class="inline-flex items-center gap-2 border border-[#2E1A13]/25 text-cacao px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Tap to Call</a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.08s">
+            <div class="map-wrap">
+              <iframe title="Panaderia Mexicana Cinco de Mayo on Google Maps" src="https://www.google.com/maps?q=Panaderia+Mexicana+Cinco+de+Mayo+8416+SE+32nd+Ave+Portland+OR+97222&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-cacao text-[#E8D7C5] pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-9 pb-10 border-b border-white/10">
+        <div><div class="flex items-center gap-3 mb-4"><span class="w-10 h-10 rounded-full bg-marigold text-cacao flex items-center justify-center display font-bold text-lg">5</span><div><p class="display text-xl font-bold text-white leading-none">Cinco de Mayo</p><p class="text-[10px] uppercase tracking-[0.22em] text-[#C7A88F] mt-1">Panadería · Portland</p></div></div><p class="text-sm leading-relaxed text-[#D8C2AE] max-w-xs">Fresh pan dulce, tortillas, tamales, tortas and tacos on SE 32nd Ave.</p></div>
+        <div><p class="text-white font-bold mb-4">Visit</p><p class="text-sm leading-relaxed text-[#D8C2AE]">8416 SE 32nd Ave<br>Portland, OR 97222<br>United States</p><a href="tel:+19712061200" class="inline-block mt-3 text-sm font-semibold text-[#F8DFA5] hover:underline">+1 971-206-1200</a></div>
+        <div><p class="text-white font-bold mb-4">Hours</p><p class="text-sm leading-relaxed text-[#D8C2AE]">Daily 9 AM – 8 PM<br><span class="text-xs text-[#BCA08A]">Holiday hours may differ.</span></p><p class="text-xs text-[#BCA08A] mt-3">Takeaway · A few tables &amp; seats</p></div>
+        <div><p class="text-white font-bold mb-4">Quick Links</p><ul class="space-y-2 text-sm text-[#D8C2AE]"><li><a href="#counter" class="hover:text-white">What We Make</a></li><li><a href="#market" class="hover:text-white">The Panadería</a></li><li><a href="#reviews" class="hover:text-white">Google Reviews</a></li><li><a href="#visit" class="hover:text-white">Visit &amp; Hours</a></li><li><a href="https://www.google.com/maps/place/Panaderia+Mexicana+Cinco+de+Mayo/@45.4622526,-122.6295028,17z/data=!3m1!4b1!4m6!3m5!1s0x54950aca69466b79:0x6ab13471e2ec28d7!8m2!3d45.4622526!4d-122.6295028!16s%2Fg%2F1tcvtkpn?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="hover:text-white">Google Maps ↗</a></li></ul></div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#BCA08A]">
+        <p>© 2026 Panaderia Mexicana Cinco de Mayo.</p>
+        <p class="md:text-right max-w-xl">Complimentary preview concept prepared for Panaderia Mexicana Cinco de Mayo. Details shown come from public Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const header=document.getElementById('siteHeader');
+      const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>40);
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu'),icon=document.getElementById('menuIcon');
+      function closeMenu(){menu.classList.add('hidden');btn.setAttribute('aria-expanded','false');icon.innerHTML='<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';}
+      btn.addEventListener('click',()=>{
+        const open=menu.classList.contains('hidden');
+        menu.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',String(open));
+        icon.innerHTML=open?'<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>':'<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+      const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const els=document.querySelectorAll('.reveal');
+      if(reduce||!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('show'));}
+      else{const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});els.forEach(el=>io.observe(el));}
+    })();
+  </script>
+</body>
+</html>
