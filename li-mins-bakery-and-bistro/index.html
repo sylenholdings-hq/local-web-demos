@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Li Min's Bakery &amp; Bistro | Asian Pastries &amp; Bistro on SE Division St, Portland</title>
+  <meta name="description" content="Li Min's Bakery & Bistro in Portland, OR. Baked BBQ pork buns, wife cakes, egg tarts, pineapple buns, pork floss egg rolls and taro buns. Dine-in & takeaway. 4.5 stars, 202 Google reviews.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: '#2F4A3E',
+            rice: '#F4F2EA',
+            charcoal: '#1F2421',
+            apricot: '#D1864A',
+            clay: '#5C6961'
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['"Source Sans 3"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--sage:#2F4A3E;--rice:#F4F2EA;--charcoal:#1F2421;--apricot:#D1864A;--clay:#5C6961;--paper:#FFFDF8;--line:#DDE0D6}
+    html{scroll-behavior:smooth}
+    body{font-family:'Source Sans 3',sans-serif;background:#F4F2EA;color:#1F2421;margin:0}
+    .display{font-family:Syne,sans-serif;letter-spacing:-0.035em}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)}.group:hover .img-hover{transform:scale(1.04)}
+    .bg-sage{background-color:#2F4A3E !important}.text-sage{color:#2F4A3E !important}.border-sage{border-color:#2F4A3E !important}
+    .bg-rice{background-color:#F4F2EA !important}.text-rice{color:#F4F2EA !important}.border-rice{border-color:#F4F2EA !important}
+    .bg-charcoal{background-color:#1F2421 !important}.text-charcoal{color:#1F2421 !important}.border-charcoal{border-color:#1F2421 !important}
+    .bg-apricot{background-color:#D1864A !important}.text-apricot{color:#D1864A !important}.border-apricot{border-color:#D1864A !important}
+    .text-clay{color:#5C6961 !important}.text-apricot{color:#8F4E1B !important}.bg-paper{background-color:#FFFDF8 !important}.border-line{border-color:#DDE0D6 !important}
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;color:#fff;background:transparent;border-bottom:1px solid transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header a,.site-header button{color:#fff;text-shadow:0 1px 10px rgba(20,28,24,.28)}
+    .site-header.is-scrolled a,.site-header.is-scrolled button{text-shadow:none}
+    .site-header #mobileMenu{background:rgba(33,52,43,.98);border-top:1px solid rgba(255,255,255,.14)}
+    .site-header.is-scrolled{background:rgba(33,52,43,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(20,28,24,.18)}
+    .site-header.is-scrolled #mobileMenu{background:rgba(33,52,43,.98)}
+    .map-wrap{position:relative;width:100%;height:420px;min-height:360px;overflow:hidden;border-radius:22px;background:#DDE0D6}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:480px}}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+  <header id="siteHeader" class="site-header">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-nowrap gap-3" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="w-11 h-11 rounded-xl bg-apricot text-charcoal flex items-center justify-center display font-extrabold text-[14px] leading-none tracking-[-0.03em] shrink-0">LM</span>
+        <span class="flex flex-col leading-none">
+          <span class="display text-lg sm:text-xl font-bold tracking-tight whitespace-nowrap">Li Min's</span>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-white/85 mt-1 whitespace-nowrap">Bakery &amp; Bistro</span>
+        </span>
+      </a>
+      <div class="hidden lg:flex items-center gap-7 text-sm font-semibold whitespace-nowrap">
+        <a href="#pastries" class="hover:text-[#F4C79E] transition shrink-0">Bakery Case</a>
+        <a href="#bistro" class="hover:text-[#F4C79E] transition shrink-0">Bistro Visit</a>
+        <a href="#reviews" class="hover:text-[#F4C79E] transition shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-[#F4C79E] transition shrink-0">Hours &amp; Location</a>
+      </div>
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="tel:+15039542883" class="inline-flex items-center gap-2 bg-[#D68A4A] text-[#1F2421] px-5 py-2.5 rounded-full text-sm font-bold hover:bg-[#C97C3D] transition min-h-[44px] shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="lg:hidden hidden">
+      <div class="px-6 py-6 flex flex-col gap-1 text-base">
+        <a href="#pastries" class="mobile-link py-3 border-b border-white/10">Bakery Case</a>
+        <a href="#bistro" class="mobile-link py-3 border-b border-white/10">Bistro Visit</a>
+        <a href="#reviews" class="mobile-link py-3 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-3">Hours &amp; Location</a>
+        <a href="tel:+15039542883" class="mt-4 inline-flex justify-center items-center gap-2 bg-[#D68A4A] text-[#1F2421] px-5 py-3 rounded-full font-bold min-h-[48px]">Call +1 503-954-2883</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="relative grid lg:grid-cols-12 min-h-[88vh]">
+      <div class="lg:col-span-6 min-h-[340px] lg:min-h-full relative overflow-hidden bg-[#DDE0D6]">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1400&q=80" alt="Fresh golden baked pastries from the bakery case" class="w-full h-full object-cover absolute inset-0">
+        <div class="absolute inset-0 pointer-events-none" style="background:linear-gradient(180deg,rgba(20,28,24,.38) 0%,rgba(20,28,24,.10) 18%,rgba(20,28,24,0) 42%)"></div>
+      </div>
+      <div class="lg:col-span-6 bg-sage text-rice flex items-center px-5 sm:px-8 lg:px-12 pt-28 pb-14 lg:pt-32 lg:pb-20">
+        <div class="max-w-xl reveal">
+          <p class="text-[#F4C79E] uppercase tracking-[0.26em] text-xs font-bold mb-5">SE Division St · Bakery &amp; Bistro</p>
+          <h1 class="display text-white text-4xl sm:text-5xl lg:text-[3.7rem] font-extrabold leading-[1.02] mb-6">Fresh Asian bakes, <span class="text-[#F4C79E]">stay a while.</span></h1>
+          <p class="text-white/90 text-base sm:text-lg leading-relaxed mb-8">Baked BBQ pork buns, wife cakes, egg tarts, pineapple buns, pork floss egg rolls and taro buns, with dine-in and takeaway on SE Division Street.</p>
+          <div class="flex flex-wrap items-center gap-3 mb-9">
+            <a href="https://www.google.com/maps/place/Li+Min's+Bakery+%26+Bistro/@45.5049156,-122.5747238,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a1ec5b7a7cb5:0xd8728b1857324bdd!8m2!3d45.5049156!4d-122.5747238!16s%2Fg%2F11fprc31jz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-apricot text-charcoal px-7 py-3.5 rounded-full font-bold hover:bg-[#BE723A] transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+              Get Directions
+            </a>
+            <a href="#pastries" class="inline-flex items-center gap-2 border border-white/45 text-white px-7 py-3.5 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Explore the Case</a>
+          </div>
+          <div class="inline-flex flex-wrap items-center gap-4 bg-[#1F2421]/40 border border-white/15 rounded-2xl px-5 py-3">
+            <span class="text-[#F4C79E]" aria-hidden="true">★★★★★</span>
+            <span class="display text-2xl font-extrabold text-white">4.5</span>
+            <span class="h-6 w-px bg-white/25 hidden sm:block"></span>
+            <span class="text-sm text-white/90"><strong>202 Google reviews</strong> · Authentic bakes, reasonable prices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg-charcoal text-rice py-4">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-7 gap-y-2 text-[11px] sm:text-xs font-semibold tracking-[0.15em] uppercase">
+        <span>Dine-In &amp; Takeaway</span><span>Open Fri–Wed 8:30 AM – 7 PM</span><span>Thursday Closed</span><span>SE Division Street, Portland</span>
+      </div>
+    </div>
+
+    <section id="pastries" class="py-20 lg:py-28 bg-rice">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 reveal">
+          <div><p class="text-apricot uppercase tracking-[0.26em] text-xs font-bold mb-4">The Bakery Case</p><h2 class="display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-charcoal leading-[1.06]">Sweet and savory, <span class="text-sage">fresh daily.</span></h2></div>
+          <p class="text-clay max-w-md leading-relaxed">A wide variety of fresh, authentic Asian pastries noted for generous fillings and friendly, efficient service.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+          <div class="reveal bg-paper border border-line rounded-[22px] p-6 sm:p-8">
+            <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-[#DDE0D6] mb-6 group"><img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=1000&q=80" alt="Fresh sweet pastries and buns" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <p class="text-apricot uppercase tracking-[0.22em] text-xs font-bold mb-3">Savory Bakes</p>
+            <h3 class="display text-2xl font-bold text-charcoal mb-3">Baked BBQ Pork Buns</h3>
+            <p class="text-clay leading-relaxed">Fresh and tasty, named by Google reviewers as a classic item worth picking up by the couple.</p>
+          </div>
+          <div class="reveal bg-paper border border-line rounded-[22px] p-6 sm:p-8" style="transition-delay:.08s">
+            <div class="aspect-[16/10] rounded-2xl overflow-hidden bg-[#DDE0D6] mb-6 group"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1000&q=80" alt="Assorted bakery sweets" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <p class="text-apricot uppercase tracking-[0.22em] text-xs font-bold mb-3">Classic Sweets</p>
+            <h3 class="display text-2xl font-bold text-charcoal mb-3">Wife Cakes &amp; Egg Tarts</h3>
+            <p class="text-clay leading-relaxed">Traditional favorites alongside pineapple buns, pork floss egg rolls, and taro buns.</p>
+          </div>
+        </div>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <div class="bg-sage text-rice rounded-2xl px-5 py-4"><p class="display font-bold text-lg">Pineapple Buns</p><p class="text-sm text-white/80 mt-1">A bakery-case staple</p></div>
+          <div class="bg-sage text-rice rounded-2xl px-5 py-4"><p class="display font-bold text-lg">Egg Tarts</p><p class="text-sm text-white/80 mt-1">Sweet custard favorite</p></div>
+          <div class="bg-sage text-rice rounded-2xl px-5 py-4"><p class="display font-bold text-lg">Pork Floss Egg Rolls</p><p class="text-sm text-white/80 mt-1">Savory, soft, shareable</p></div>
+          <div class="bg-sage text-rice rounded-2xl px-5 py-4"><p class="display font-bold text-lg">Taro Buns</p><p class="text-sm text-white/80 mt-1">Classic Chinese bakery bite</p></div>
+        </div>
+        <p class="mt-8 text-xs text-clay reveal">Offerings listed from publicly available Google Business details and review highlights.</p>
+      </div>
+    </section>
+
+    <section id="bistro" class="py-20 lg:py-24 bg-paper border-t border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-5 reveal">
+            <p class="text-apricot uppercase tracking-[0.26em] text-xs font-bold mb-4">Bakery &amp; Bistro</p>
+            <h2 class="display text-3xl sm:text-4xl font-extrabold text-charcoal leading-[1.08] mb-5">Grab a bun, or sit down for a bit.</h2>
+            <p class="text-clay text-base sm:text-lg leading-relaxed mb-6">Li Min's offers both dine-in and takeaway, so you can settle in on SE Division Street or pick up a box of pastries on your way.</p>
+            <div class="border-l-4 border-apricot pl-5 py-1">
+              <p class="font-bold text-charcoal">Good to know</p>
+              <p class="text-sm text-clay leading-relaxed mt-1">Reviewers mention friendly staff, efficient service, reasonable prices, and that the bakery prefers cash payments.</p>
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-2 gap-4 reveal" style="transition-delay:.08s">
+            <div class="aspect-[4/5] rounded-[22px] overflow-hidden bg-[#DDE0D6] group"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Warm cafe seating for a relaxed visit" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <div class="aspect-[4/5] rounded-[22px] overflow-hidden bg-[#DDE0D6] mt-8 group"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=800&q=80" alt="Bakery display case with fresh goods" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="py-20 lg:py-28 bg-rice">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-8 grid gap-5 reveal">
+            <blockquote class="bg-paper border border-line rounded-[22px] p-6 sm:p-8">
+              <p class="text-apricot mb-3">★★★★★</p>
+              <p class="text-charcoal text-base sm:text-lg leading-relaxed">“A local bakery with lots of authentic baked goods. I got a couple of classic items such as baked BBQ pork buns which were fresh and tasty. Prices are reasonable.”</p>
+              <footer class="mt-4 text-xs text-clay uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+            <blockquote class="bg-paper border border-line rounded-[22px] p-6 sm:p-8">
+              <p class="text-apricot mb-3">★★★★★</p>
+              <p class="text-charcoal text-base sm:text-lg leading-relaxed">“So many affordable options at this Chinese bakery, and they're really great. I got 2 buns for a total of around $3.”</p>
+              <footer class="mt-4 text-xs text-clay uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+          </div>
+          <div class="lg:col-span-4 reveal" style="transition-delay:.08s">
+            <p class="text-apricot uppercase tracking-[0.26em] text-xs font-bold mb-4">Google Reviews</p>
+            <h2 class="display text-3xl sm:text-4xl font-extrabold text-charcoal leading-tight mb-5">Authentic and <span class="text-sage">affordable.</span></h2>
+            <div class="flex items-end gap-3 mb-4"><span class="display text-7xl font-extrabold text-sage leading-none">4.5</span><div class="pb-1"><p class="text-apricot text-lg leading-none">★★★★★</p><p class="text-clay text-sm mt-1">202 Google reviews</p></div></div>
+            <p class="text-clay leading-relaxed mb-8">Guests highlight fresh, authentic Asian pastries, both savory and sweet, along with reasonable prices and efficient service.</p>
+            <a href="https://www.google.com/maps/place/Li+Min's+Bakery+%26+Bistro/@45.5049156,-122.5747238,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a1ec5b7a7cb5:0xd8728b1857324bdd!8m2!3d45.5049156!4d-122.5747238!16s%2Fg%2F11fprc31jz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-sage text-rice px-6 py-3.5 rounded-full font-semibold hover:bg-[#22382E] transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+              Leave a Review
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="py-20 lg:py-28 bg-sage text-rice">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+          <div class="reveal">
+            <p class="text-[#F4C79E] uppercase tracking-[0.26em] text-xs font-bold mb-4">Hours &amp; Location</p>
+            <h2 class="display text-white text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.06] mb-4">Come by on SE Division.</h2>
+            <p class="text-white/85 text-base sm:text-lg leading-relaxed mb-7">Open Friday through Wednesday, 8:30 AM to 7 PM. Closed Thursdays.</p>
+            <div class="bg-[#1F2421]/55 border border-white/15 rounded-[22px] p-6 sm:p-8">
+              <div class="space-y-5">
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-apricot text-charcoal flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></span><div><p class="font-bold text-white mb-1">Address</p><p class="text-white/85 leading-relaxed">8615 SE Division St,<br>Portland, OR 97266, United States</p></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-apricot text-charcoal flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></span><div><p class="font-bold text-white mb-1">Phone</p><a href="tel:+15039542883" class="text-[#F4C79E] font-semibold hover:underline">+1 503-954-2883</a></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-apricot text-charcoal flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div class="w-full"><p class="font-bold text-white mb-2">Weekly Hours</p>
+                  <ul class="text-white/85 text-sm">
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Monday</span><span>8:30 AM – 7 PM</span></li>
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Tuesday</span><span>8:30 AM – 7 PM</span></li>
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Wednesday</span><span>8:30 AM – 7 PM</span></li>
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Thursday</span><span class="text-[#F4C79E] font-semibold">Closed</span></li>
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Friday</span><span class="text-right">8:30 AM – 7 PM <small class="block text-xs">(Christmas Day hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-white/10 flex justify-between gap-3"><span>Saturday</span><span>8:30 AM – 7 PM</span></li>
+                    <li class="py-1.5 flex justify-between gap-3"><span>Sunday</span><span>8:30 AM – 7 PM</span></li>
+                  </ul>
+                  <p class="text-xs text-white/70 mt-3">Holiday hours may differ. Dine-in &amp; takeaway.</p>
+                </div></div>
+              </div>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/place/Li+Min's+Bakery+%26+Bistro/@45.5049156,-122.5747238,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a1ec5b7a7cb5:0xd8728b1857324bdd!8m2!3d45.5049156!4d-122.5747238!16s%2Fg%2F11fprc31jz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-apricot text-charcoal px-6 py-3 rounded-full font-bold hover:bg-[#BE723A] transition min-h-[48px]">Open in Google Maps</a>
+                <a href="tel:+15039542883" class="inline-flex items-center gap-2 border border-white/35 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/10 transition min-h-[48px]">Tap to Call</a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal min-h-[420px] lg:min-h-full" style="transition-delay:.08s">
+            <div class="map-wrap">
+              <iframe title="Li Min's Bakery & Bistro on Google Maps" src="https://www.google.com/maps?q=Li+Min%27s+Bakery+%26+Bistro+8615+SE+Division+St+Portland+OR+97266&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-[#C7D0C9] pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-9 pb-10 border-b border-white/10">
+        <div><div class="flex items-center gap-3 mb-4"><span class="w-10 h-10 rounded-xl bg-apricot text-charcoal flex items-center justify-center display font-extrabold">LM</span><div><p class="display text-xl font-bold text-white leading-none">Li Min's</p><p class="text-[10px] uppercase tracking-[0.22em] text-[#9AA79E] mt-1">Bakery &amp; Bistro</p></div></div><p class="text-sm leading-relaxed text-[#B9C4BC] max-w-xs">Fresh Asian pastries and bistro comfort on SE Division Street in Portland.</p></div>
+        <div><p class="text-white font-bold mb-4">Visit</p><p class="text-sm leading-relaxed text-[#B9C4BC]">8615 SE Division St<br>Portland, OR 97266<br>United States</p><a href="tel:+15039542883" class="inline-block mt-3 text-sm font-semibold text-[#F4C79E] hover:underline">+1 503-954-2883</a></div>
+        <div><p class="text-white font-bold mb-4">Hours</p><p class="text-sm leading-relaxed text-[#B9C4BC]">Fri–Wed 8:30 AM – 7 PM<br>Thursday Closed<br><span class="text-xs text-[#96A59B]">Holiday hours may differ.</span></p><p class="text-xs text-[#96A59B] mt-3">Dine-in &amp; Takeaway</p></div>
+        <div><p class="text-white font-bold mb-4">Quick Links</p><ul class="space-y-2 text-sm text-[#B9C4BC]"><li><a href="#pastries" class="hover:text-white">Bakery Case</a></li><li><a href="#bistro" class="hover:text-white">Bistro Visit</a></li><li><a href="#reviews" class="hover:text-white">Google Reviews</a></li><li><a href="#visit" class="hover:text-white">Hours &amp; Location</a></li><li><a href="https://www.google.com/maps/place/Li+Min's+Bakery+%26+Bistro/@45.5049156,-122.5747238,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a1ec5b7a7cb5:0xd8728b1857324bdd!8m2!3d45.5049156!4d-122.5747238!16s%2Fg%2F11fprc31jz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="hover:text-white">Google Maps ↗</a></li></ul></div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#96A59B]">
+        <p>© 2026 Li Min's Bakery &amp; Bistro.</p>
+        <p class="md:text-right max-w-xl">Complimentary preview concept prepared for Li Min's Bakery &amp; Bistro. Details shown come from public Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const header=document.getElementById('siteHeader');
+      const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>40);
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu'),icon=document.getElementById('menuIcon');
+      function closeMenu(){menu.classList.add('hidden');btn.setAttribute('aria-expanded','false');icon.innerHTML='<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';}
+      btn.addEventListener('click',()=>{
+        const open=menu.classList.contains('hidden');
+        menu.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',String(open));
+        icon.innerHTML=open?'<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>':'<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+      const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const els=document.querySelectorAll('.reveal');
+      if(reduce||!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('show'));}
+      else{const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});els.forEach(el=>io.observe(el));}
+    })();
+  </script>
+</body>
+</html>
