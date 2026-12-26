@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mei Sum Bakery | Classic Chinese Bakery on SE Powell Blvd, Portland</title>
+  <meta name="description" content="Mei Sum Bakery in Portland, OR. Pineapple buns, ham and cheese buns, egg tarts, BBQ pork buns, custard buns and sesame balls. Wed–Mon 8 AM–6 PM, Tue closed. 4.6 stars, 273 Google reviews.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            porcelain: '#FBF8F1',
+            vermilion: '#A82924',
+            ink: '#231C1A',
+            jade: '#1E5B4C',
+            muted: '#5D524C'
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--porcelain:#FBF8F1;--vermilion:#A82924;--ink:#231C1A;--jade:#1E5B4C;--muted:#5D524C;--line:#E6DDD1;--paper:#FFFDF9}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,sans-serif;background:#FBF8F1;color:#231C1A;margin:0}
+    .display{font-family:'Cormorant Garamond',serif;letter-spacing:-0.015em}
+    .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+    .reveal.show{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .img-hover{transition:transform .6s cubic-bezier(.22,1,.36,1)}.group:hover .img-hover{transform:scale(1.04)}
+    .bg-porcelain{background-color:#FBF8F1 !important}.text-porcelain{color:#FBF8F1 !important}.border-porcelain{border-color:#FBF8F1 !important}
+    .bg-vermilion{background-color:#A82924 !important}.text-vermilion{color:#A82924 !important}.border-vermilion{border-color:#A82924 !important}
+    .bg-ink{background-color:#231C1A !important}.text-ink{color:#231C1A !important}.border-ink{border-color:#231C1A !important}
+    .bg-jade{background-color:#1E5B4C !important}.text-jade{color:#1E5B4C !important}.border-jade{border-color:#1E5B4C !important}
+    .text-muted{color:#5D524C !important}.bg-paper{background-color:#FFFDF9 !important}.border-line{border-color:#E6DDD1 !important}
+    .site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;color:#fff;background:linear-gradient(180deg,rgba(35,28,26,.84) 0%,rgba(35,28,26,.38) 80%,rgba(35,28,26,0) 100%);border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+    .site-header.is-scrolled{background:rgba(35,28,26,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.16);box-shadow:0 10px 30px rgba(35,28,26,.24)}
+    .site-header a,.site-header button{color:#fff}
+    .site-header #mobileMenu{background:rgba(35,28,26,.99);border-top:1px solid rgba(255,255,255,.14)}
+    .hero{background-image:linear-gradient(180deg,rgba(35,28,26,.65) 0%,rgba(35,28,26,.18) 150px,rgba(35,28,26,.42) 100%),url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:center}
+    .hero-card{background:#FBF8F1;box-shadow:0 0 0 8px rgba(251,248,241,.55),0 24px 60px rgba(35,28,26,.28);border:1px solid rgba(168,41,36,.32)}
+    .seal{width:58px;height:58px;border:2px solid #A82924;color:#A82924;display:flex;align-items:center;justify-content:center;font-weight:700;letter-spacing:.05em}
+    .map-wrap{position:relative;width:100%;height:420px;min-height:360px;overflow:hidden;border-radius:18px;background:#E6DDD1}
+    .map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;min-height:360px;border:0;display:block}
+    @media (min-width:1024px){.map-wrap{height:100%;min-height:480px}}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+  <header id="siteHeader" class="site-header">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between flex-nowrap gap-3" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="seal rounded-sm bg-porcelain display text-xl leading-none">美</span>
+        <span class="flex flex-col leading-none">
+          <span class="display text-xl sm:text-2xl font-bold tracking-tight whitespace-nowrap">Mei Sum Bakery</span>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-white/85 mt-1 whitespace-nowrap">Chinese Bakery · Portland</span>
+        </span>
+      </a>
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium whitespace-nowrap">
+        <a href="#case" class="hover:text-[#F4C8B8] transition shrink-0">From the Case</a>
+        <a href="#values" class="hover:text-[#F4C8B8] transition shrink-0">Why Locals Come</a>
+        <a href="#reviews" class="hover:text-[#F4C8B8] transition shrink-0">Reviews</a>
+        <a href="#visit" class="hover:text-[#F4C8B8] transition shrink-0">Visit &amp; Hours</a>
+      </div>
+      <div class="hidden lg:flex items-center shrink-0">
+        <a href="tel:+15037773391" class="inline-flex items-center gap-2 bg-vermilion text-porcelain px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#8C201C] transition min-h-[44px]" style="color:#FFFDF9 !important">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/10">
+        <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="lg:hidden hidden">
+      <div class="px-6 py-6 flex flex-col gap-1 text-base">
+        <a href="#case" class="mobile-link py-3 border-b border-white/10">From the Case</a>
+        <a href="#values" class="mobile-link py-3 border-b border-white/10">Why Locals Come</a>
+        <a href="#reviews" class="mobile-link py-3 border-b border-white/10">Reviews</a>
+        <a href="#visit" class="mobile-link py-3">Visit &amp; Hours</a>
+        <a href="tel:+15037773391" class="mt-4 inline-flex justify-center items-center gap-2 bg-vermilion text-porcelain px-5 py-3 rounded-full font-semibold min-h-[48px]" style="color:#FFFDF9 !important">Call +1 503-777-3391</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero relative min-h-[90vh] flex items-center justify-center pt-28 pb-16">
+      <div class="w-full max-w-4xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="hero-card reveal rounded-[6px] px-6 py-10 sm:px-12 sm:py-14 text-center">
+          <p class="text-vermilion uppercase tracking-[0.3em] text-xs font-bold mb-5">SE Powell Blvd · Portland, OR</p>
+          <h1 class="display text-ink text-4xl sm:text-6xl lg:text-7xl font-bold leading-[0.98] mb-5">Soft buns, golden tarts, <span class="italic text-vermilion">everyday prices.</span></h1>
+          <p class="text-muted text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-8">A classic Chinese bakery turning out pineapple buns, BBQ pork buns, egg tarts, sesame balls, and more, with friendly service and most items $2 or less.</p>
+          <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
+            <a href="https://www.google.com/maps/place/Mei+Sum+Bakery/@45.4989326,-122.5795012,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a048f9dd94e1:0xbb14baaac2cfef48!8m2!3d45.4989326!4d-122.5795012!16s%2Fg%2F11c6djqrbz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-vermilion text-porcelain px-7 py-3.5 rounded-full font-semibold hover:bg-[#8C201C] transition min-h-[48px]" style="color:#FFFDF9 !important">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+              Get Directions
+            </a>
+            <a href="#case" class="inline-flex items-center gap-2 border border-[#A82924]/45 text-vermilion px-7 py-3.5 rounded-full font-semibold hover:bg-[#A82924]/10 transition min-h-[48px]">See the Bakery Case</a>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3 text-sm text-ink">
+            <span class="text-vermilion" aria-hidden="true">★★★★★</span>
+            <strong class="display text-2xl font-bold">4.6</strong>
+            <span class="text-muted">273 Google reviews · Cantonese pastries &amp; amazing prices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg-vermilion text-porcelain py-4">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-2 text-xs font-semibold tracking-[0.15em] uppercase">
+        <span>Wed–Mon 8 AM – 6 PM</span><span>Tuesday Closed</span><span>Dine-in &amp; Takeaway Counter</span><span>No Delivery</span>
+      </div>
+    </div>
+
+    <section id="case" class="py-20 lg:py-28 bg-porcelain">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14 reveal">
+          <p class="text-vermilion uppercase tracking-[0.28em] text-xs font-bold mb-4">From the Bakery Case</p>
+          <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-[1.06] mb-4">The buns people come back for.</h2>
+          <p class="text-muted text-base sm:text-lg leading-relaxed">A wide variety of fresh Cantonese pastries, from fluffy soft buns to creamy egg tarts and generous filled rolls.</p>
+        </div>
+        <div class="space-y-10 lg:space-y-14">
+          <article class="reveal grid md:grid-cols-12 gap-6 md:gap-10 items-center">
+            <div class="md:col-span-6 aspect-[16/10] rounded-[18px] overflow-hidden bg-[#E6DDD1] group"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=80" alt="Golden baked buns and pastries" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <div class="md:col-span-6">
+              <span class="text-xs font-bold tracking-[0.22em] uppercase text-jade">Soft &amp; Fluffy</span>
+              <h3 class="display text-3xl sm:text-4xl font-bold text-ink mt-2 mb-3">Pineapple Bun &amp; Ham and Cheese Bun</h3>
+              <p class="text-muted leading-relaxed mb-4">Reviewers call out the pineapple buns and fluffy, soft buns with good flavor and a fair amount of filling.</p>
+              <div class="flex flex-wrap gap-2"><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Pineapple Bun</span><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Ham &amp; Cheese Bun</span></div>
+            </div>
+          </article>
+          <article class="reveal grid md:grid-cols-12 gap-6 md:gap-10 items-center">
+            <div class="md:col-span-6 md:order-2 aspect-[16/10] rounded-[18px] overflow-hidden bg-[#E6DDD1] group"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1100&q=80" alt="Assorted bakery sweets and pastries" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <div class="md:col-span-6 md:order-1">
+              <span class="text-xs font-bold tracking-[0.22em] uppercase text-jade">Sweet &amp; Creamy</span>
+              <h3 class="display text-3xl sm:text-4xl font-bold text-ink mt-2 mb-3">Egg Tarts &amp; Custard Buns</h3>
+              <p class="text-muted leading-relaxed mb-4">Creamy egg tarts and custard buns are favorites alongside coconut buns and sesame balls on the pastry counter.</p>
+              <div class="flex flex-wrap gap-2"><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Egg Tarts</span><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Custard Buns</span><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Sesame Balls</span></div>
+            </div>
+          </article>
+          <article class="reveal grid md:grid-cols-12 gap-6 md:gap-10 items-center">
+            <div class="md:col-span-6 aspect-[16/10] rounded-[18px] overflow-hidden bg-[#E6DDD1] group"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=80" alt="Fresh baked bread assortment" class="w-full h-full object-cover img-hover" loading="lazy"></div>
+            <div class="md:col-span-6">
+              <span class="text-xs font-bold tracking-[0.22em] uppercase text-jade">Savory Favorites</span>
+              <h3 class="display text-3xl sm:text-4xl font-bold text-ink mt-2 mb-3">BBQ Pork Buns &amp; Hot Dog Buns</h3>
+              <p class="text-muted leading-relaxed mb-4">Generously filled BBQ pork buns and the soft, fluffy hot dog buns named as a household favorite in Google reviews.</p>
+              <div class="flex flex-wrap gap-2"><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">BBQ Pork Buns</span><span class="border border-[#E6DDD1] bg-paper rounded-full px-4 py-1.5 text-xs font-semibold text-ink">Hot Dog Buns</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="mt-10 text-xs text-muted reveal">Offerings listed from publicly available Google Business details and review highlights.</p>
+      </div>
+    </section>
+
+    <section id="values" class="py-20 lg:py-24 bg-paper border-t border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8 reveal">
+          <div class="border-t-2 border-vermilion pt-6"><span class="display text-4xl font-bold text-vermilion">01</span><h3 class="display text-2xl font-bold text-ink mt-3 mb-2">Fresh Cantonese classics</h3><p class="text-muted leading-relaxed">A wide variety of soft buns, tarts, and sesame balls baked for the neighborhood counter.</p></div>
+          <div class="border-t-2 border-vermilion pt-6"><span class="display text-4xl font-bold text-vermilion">02</span><h3 class="display text-2xl font-bold text-ink mt-3 mb-2">Easy on the wallet</h3><p class="text-muted leading-relaxed">Google reviewers highlight amazing prices, with most everything $2 or less.</p></div>
+          <div class="border-t-2 border-vermilion pt-6"><span class="display text-4xl font-bold text-vermilion">03</span><h3 class="display text-2xl font-bold text-ink mt-3 mb-2">Friendly, attentive service</h3><p class="text-muted leading-relaxed">A small SE Powell Blvd bakery where staff are noted for warm, helpful service.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="py-20 lg:py-28 bg-vermilion text-porcelain">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-4 reveal">
+            <p class="text-[#F9DCC9] uppercase tracking-[0.28em] text-xs font-bold mb-4">Google Reviews</p>
+            <h2 class="display text-3xl sm:text-4xl font-bold leading-tight mb-5">A neighborhood favorite, <span class="text-[#F9DCC9]">4.6 stars.</span></h2>
+            <div class="flex items-end gap-3 mb-4"><span class="display text-7xl font-bold text-[#F9DCC9] leading-none">4.6</span><div class="pb-1"><p class="text-[#F9DCC9] text-lg leading-none">★★★★★</p><p class="text-white/85 text-sm mt-1">273 Google reviews</p></div></div>
+            <p class="text-white/90 leading-relaxed mb-8">Locals praise the variety of fresh Cantonese pastries, generous fillings, friendly staff, and prices that keep them coming back.</p>
+            <a href="https://www.google.com/maps/place/Mei+Sum+Bakery/@45.4989326,-122.5795012,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a048f9dd94e1:0xbb14baaac2cfef48!8m2!3d45.4989326!4d-122.5795012!16s%2Fg%2F11c6djqrbz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-porcelain text-vermilion px-6 py-3.5 rounded-full font-semibold hover:bg-white transition min-h-[48px]">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z"/></svg>
+              Leave a Review
+            </a>
+          </div>
+          <div class="lg:col-span-8 grid gap-5 reveal" style="transition-delay:.08s">
+            <blockquote class="rounded-2xl p-6 sm:p-8 border border-white/25" style="background:rgba(35,28,26,.22)">
+              <p class="text-[#F9DCC9] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“They have the fluffiest, softest hot dog buns here! Those are our favorites along with any of the pineapple buns, egg tarts, sesame balls, and coconut buns. You really can’t go wrong.”</p>
+              <footer class="mt-4 text-xs text-white/70 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+            <blockquote class="rounded-2xl p-6 sm:p-8 border border-white/25" style="background:rgba(35,28,26,.22)">
+              <p class="text-[#F9DCC9] mb-3">★★★★★</p>
+              <p class="text-white text-base sm:text-lg leading-relaxed">“Great little Chinese bakery! Their buns are huge, nice and soft with a good flavor. Fair amount of filling… prices are amazing! Most everything is $2 or less.”</p>
+              <footer class="mt-4 text-xs text-white/70 uppercase tracking-[0.18em]">Google review excerpt</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="py-20 lg:py-28 bg-porcelain">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+          <div class="reveal min-h-[420px] lg:min-h-full">
+            <div class="map-wrap">
+              <iframe title="Mei Sum Bakery on Google Maps" src="https://www.google.com/maps?q=Mei+Sum+Bakery+8001+SE+Powell+Blvd+N+Portland+OR+97206&output=embed" width="100%" height="100%" style="border:0;display:block;width:100%;height:100%;min-height:360px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+          <div class="reveal" style="transition-delay:.08s">
+            <p class="text-vermilion uppercase tracking-[0.28em] text-xs font-bold mb-4">Visit the Bakery</p>
+            <h2 class="display text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight mb-4">Find us on SE Powell Blvd.</h2>
+            <p class="text-muted text-base sm:text-lg leading-relaxed mb-7">Open Wednesday through Monday from 8 AM to 6 PM. Closed Tuesdays.</p>
+            <div class="bg-paper border border-line rounded-2xl p-6 sm:p-8">
+              <div class="space-y-5">
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-vermilion/10 text-vermilion flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></span><div><p class="font-bold text-ink mb-1">Address</p><p class="text-muted leading-relaxed">8001 SE Powell Blvd N,<br>Portland, OR 97206, United States</p></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-vermilion/10 text-vermilion flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M2.5 5.5c0 8.284 6.716 15 15 15h1a2 2 0 0 0 2-2v-.93a2 2 0 0 0-1.553-1.949l-2.723-.605a2 2 0 0 0-2.03.77l-.354.472a12.042 12.042 0 0 1-5.097-5.097l.472-.353a2 2 0 0 0 .77-2.031l-.605-2.723A2 2 0 0 0 7.43 3.5H6.5a4 4 0 0 0-4 4Z"/></svg></span><div><p class="font-bold text-ink mb-1">Phone</p><a href="tel:+15037773391" class="text-vermilion font-semibold hover:underline">+1 503-777-3391</a></div></div>
+                <div class="flex gap-4"><span class="w-10 h-10 rounded-full bg-vermilion/10 text-vermilion flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div class="w-full"><p class="font-bold text-ink mb-2">Weekly Hours</p>
+                  <ul class="text-muted text-sm">
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Monday</span><span>8 AM – 6 PM</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Tuesday</span><span class="text-vermilion font-semibold">Closed</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Wednesday</span><span>8 AM – 6 PM</span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Thursday</span><span class="text-right">8 AM – 6 PM <small class="block text-xs">(New Year's Eve hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Friday</span><span class="text-right">8 AM – 6 PM <small class="block text-xs">(Christmas Day hours might differ)</small></span></li>
+                    <li class="py-1.5 border-b border-line flex justify-between gap-3"><span>Saturday</span><span>8 AM – 6 PM</span></li>
+                    <li class="py-1.5 flex justify-between gap-3"><span>Sunday</span><span>8 AM – 6 PM</span></li>
+                  </ul>
+                  <p class="text-xs text-muted mt-3">Holiday hours may differ. Takeaway counter, no delivery.</p>
+                </div></div>
+              </div>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://www.google.com/maps/place/Mei+Sum+Bakery/@45.4989326,-122.5795012,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a048f9dd94e1:0xbb14baaac2cfef48!8m2!3d45.4989326!4d-122.5795012!16s%2Fg%2F11c6djqrbz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-vermilion text-porcelain px-6 py-3 rounded-full font-semibold hover:bg-[#8C201C] transition min-h-[48px]" style="color:#FFFDF9 !important">Open in Google Maps</a>
+                <a href="tel:+15037773391" class="inline-flex items-center gap-2 border border-[#231C1A]/25 text-ink px-6 py-3 rounded-full font-semibold hover:bg-white transition min-h-[48px]">Tap to Call</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink text-[#D7CFC6] pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-9 pb-10 border-b border-white/10">
+        <div><div class="flex items-center gap-3 mb-4"><span class="seal rounded-sm bg-porcelain display text-xl leading-none">美</span><div><p class="display text-2xl font-bold text-white leading-none">Mei Sum Bakery</p><p class="text-[10px] uppercase tracking-[0.22em] text-[#B8A79C] mt-1">Chinese Bakery · Portland</p></div></div><p class="text-sm leading-relaxed text-[#C8BDB3] max-w-xs">Fresh Cantonese buns, egg tarts, and classic pastries on SE Powell Blvd.</p></div>
+        <div><p class="text-white font-bold mb-4">Visit</p><p class="text-sm leading-relaxed text-[#C8BDB3]">8001 SE Powell Blvd N<br>Portland, OR 97206<br>United States</p><a href="tel:+15037773391" class="inline-block mt-3 text-sm font-semibold text-[#F4C8B8] hover:underline">+1 503-777-3391</a></div>
+        <div><p class="text-white font-bold mb-4">Hours</p><p class="text-sm leading-relaxed text-[#C8BDB3]">Wed–Mon 8 AM – 6 PM<br>Tuesday Closed<br><span class="text-xs text-[#A99B90]">Holiday hours may differ.</span></p></div>
+        <div><p class="text-white font-bold mb-4">Quick Links</p><ul class="space-y-2 text-sm text-[#C8BDB3]"><li><a href="#case" class="hover:text-white">From the Case</a></li><li><a href="#values" class="hover:text-white">Why Locals Come</a></li><li><a href="#reviews" class="hover:text-white">Google Reviews</a></li><li><a href="#visit" class="hover:text-white">Visit &amp; Hours</a></li><li><a href="https://www.google.com/maps/place/Mei+Sum+Bakery/@45.4989326,-122.5795012,17z/data=!3m1!4b1!4m6!3m5!1s0x5495a048f9dd94e1:0xbb14baaac2cfef48!8m2!3d45.4989326!4d-122.5795012!16s%2Fg%2F11c6djqrbz?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="hover:text-white">Google Maps ↗</a></li></ul></div>
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#A99B90]">
+        <p>© 2026 Mei Sum Bakery.</p>
+        <p class="md:text-right max-w-xl">Complimentary preview concept prepared for Mei Sum Bakery. Details shown come from public Google Business information.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const header=document.getElementById('siteHeader');
+      const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>40);
+      window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+      const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu'),icon=document.getElementById('menuIcon');
+      function closeMenu(){menu.classList.add('hidden');btn.setAttribute('aria-expanded','false');icon.innerHTML='<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';}
+      btn.addEventListener('click',()=>{
+        const open=menu.classList.contains('hidden');
+        menu.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',String(open));
+        icon.innerHTML=open?'<path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/>':'<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>';
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+      const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const els=document.querySelectorAll('.reveal');
+      if(reduce||!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('show'));}
+      else{const io=new IntersectionObserver((entries)=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('show');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});els.forEach(el=>io.observe(el));}
+    })();
+  </script>
+</body>
+</html>
